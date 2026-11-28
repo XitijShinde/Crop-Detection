@@ -189,6 +189,7 @@
     $("resultUncertain").hidden = ok;
     $("infoPanel").hidden = !ok;
     if (!ok) {
+      $("treatPanel").hidden = true;          // never show treatment for uncertain results
       $("uncertainReason").textContent = r.reason ? t("uncertain_reason_" + r.reason) : "";
       return;
     }
@@ -219,6 +220,87 @@
     const refs = info.references || [];
     $("cardRefs").hidden = !refs.length;
     $("infoRefs").textContent = refs.join(" · ");
+    renderTreatment(r);
+  }
+
+  /* ---------------------------------------------------------- treatment guide */
+  function el(tag, cls, text) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined && text !== null) e.textContent = text;
+    return e;
+  }
+
+  function sourceLink(src, page) {
+    const p = el("p", "src");
+    p.appendChild(document.createTextNode(t("tr_source") + ": "));
+    const a = el("a", "", src.title + (page ? ` (${t("tr_page")} ${page})` : ""));
+    a.href = src.url; a.target = "_blank"; a.rel = "noopener";
+    p.appendChild(a);
+    return p;
+  }
+
+  function productCard(item) {
+    const card = el("article", "product-card" + (item.practice ? " is-practice" : ""));
+    const head = el("div", "pc-head");
+    head.appendChild(el("span", "pc-type", t(item.practice ? "type_practice" : "type_" + item.type)));
+    if (item.product) head.appendChild(el("h4", "pc-name", item.product));
+    card.appendChild(head);
+    if (item.practice) {
+      card.appendChild(el("p", "pc-text", item.text));
+    } else {
+      card.appendChild(el("p", "pc-label", t("tr_label_claim") + ": " + item.label));
+      const dl = el("dl", "pc-facts");
+      const add = (k, v) => { if (!v) return; const d = el("div"); d.appendChild(el("dt", "", t(k))); d.appendChild(el("dd", "", v)); dl.appendChild(d); };
+      add("col_dose_ha", item.dose_ha);
+      add("col_water", item.water_l_ha ? `${item.water_l_ha} ${t("litres")}` : "");
+      add("col_per_litre", item.per_litre ? `≈ ${item.per_litre} ${item.unit}` : "");
+      add("col_per_pump", item.per_pump ? `≈ ${item.per_pump} ${item.unit}` : "");
+      add("col_phi", item.phi_days ? `${item.phi_days} ${t("phi_days")}` : t("phi_not_specified"));
+      card.appendChild(dl);
+    }
+    if (item.note) card.appendChild(el("p", "pc-note", item.note));
+    card.appendChild(sourceLink(item.source, item.page));
+    return card;
+  }
+
+  function fillProducts(listId, reasonId, items, reason) {
+    const list = $(listId);
+    list.replaceChildren(...(items || []).map(productCard));
+    list.hidden = !(items && items.length);
+    $(reasonId).hidden = !reason;
+    $(reasonId).textContent = reason ? t("reason_" + reason) : "";
+  }
+
+  function renderTreatment(r) {
+    const panel = $("treatPanel");
+    const tr = r.treatment && (r.treatment[lang] || r.treatment.en);
+    if (!tr || r.status !== "ok") { panel.hidden = true; return; }
+    panel.hidden = false;
+    // Healthy leaf: no treatment, only the fertiliser guide.
+    $("treatDisease").hidden = !!tr.healthy;
+    $("treatSafety").hidden = !!tr.healthy;
+    if (!tr.healthy) {
+      $("chemNote").hidden = !tr.chemical_note;
+      $("chemNote").textContent = tr.chemical_note || "";
+      fillProducts("chemList", "chemReason", tr.chemical, tr.chemical_reason);
+      fillProducts("orgList", "orgReason", tr.organic, tr.organic_reason);
+    }
+    const f = tr.fertilizer || { available: false, items: [] };
+    const ul = $("fertList");
+    ul.replaceChildren(...(f.items || []).map((it) => {
+      const li = el("li", "", it.text);
+      li.appendChild(sourceLink(it.source));
+      return li;
+    }));
+    ul.hidden = !(f.items && f.items.length);
+    const fr = $("fertReason");
+    fr.replaceChildren();
+    if (!f.available) {
+      fr.textContent = f.note || t(f.reason || "fert_unavailable_generic");
+      if (f.source && f.source.url) fr.appendChild(sourceLink(f.source));
+    }
+    fr.hidden = f.available;
   }
 
   applyLanguage();

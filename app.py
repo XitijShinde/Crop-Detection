@@ -22,6 +22,7 @@ from werkzeug.utils import secure_filename
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from src.disease_information import LANGUAGES, all_languages, load_kb, load_translations  # noqa: E402
+from src.treatment import treatment_all_languages  # noqa: E402
 from src.image_validation import MAX_FILE_BYTES, ValidationError, allowed_extension, validate_image_bytes  # noqa: E402
 
 log = logging.getLogger("kheticheck")
@@ -127,6 +128,7 @@ def create_app(models_dir: Path | None = None, predictor=None) -> Flask:
                 "class_name": cls,
                 "healthy": result["prediction"]["healthy"],
                 "info": all_languages(cls),
+                "treatment": treatment_all_languages(cls),
                 "low_reliability": pc.get("train_images", 999) < LOW_TRAIN_IMAGES or pc.get("f1", 1) < 0.5,
                 "alternatives": [{"class_name": t["class_name"], "confidence": t["confidence"],
                                   "crop": all_languages(t["class_name"])} for t in result["top_predictions"][1:]],
@@ -155,6 +157,8 @@ def create_app(models_dir: Path | None = None, predictor=None) -> Flask:
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     port = int(os.environ.get("KHETI_PORT", "5000"))
+    # 127.0.0.1 = this computer only (default). Set KHETI_HOST=0.0.0.0 to serve other devices (LAN / server).
+    host = os.environ.get("KHETI_HOST", "127.0.0.1")
     application = create_app()
     pid_file = ROOT / ".kheticheck.pid"  # used by STOP.bat
     pid_file.write_text(str(os.getpid()), encoding="ascii")
@@ -175,7 +179,7 @@ if __name__ == "__main__":
         threading.Thread(target=_open_when_ready, daemon=True).start()
     try:
         from waitress import serve
-        log.info("Kheti Check running at http://127.0.0.1:%d", port)
-        serve(application, host="127.0.0.1", port=port, threads=4)
+        log.info("Kheti Check running at http://%s:%d", host, port)
+        serve(application, host=host, port=port, threads=4)
     except ImportError:
-        application.run(host="127.0.0.1", port=port, debug=False)
+        application.run(host=host, port=port, debug=False)

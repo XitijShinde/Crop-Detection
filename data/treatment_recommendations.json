@@ -1,0 +1,236 @@
+{
+  "_meta": {
+    "region": "Maharashtra, India",
+    "version": "1.0",
+    "compiled": "2026-11-28",
+    "review_status": "Compiled from official sources listed below. NOT yet reviewed by an agronomist / KVK scientist - must be reviewed before field use.",
+    "method": "Chemical and biological products are included only if they have a CIB&RC label claim (Major Uses of Pesticides, as on 30.09.2026) for the same crop and disease (or a closely related crop, which is then stated). Every row was checked against the page text of the official PDF (page numbers given). Doses are copied from the label claim: formulation quantity and spray water per hectare. 'Per litre' and 'per 15-litre pump' values are arithmetic conversions of the label dose and water volume and are shown as approximate. Streptomycin + tetracycline (streptocycline) is deliberately excluded: the Government of India has issued a draft order prohibiting its use in agriculture because of antimicrobial resistance (no final gazette notification was found, so its current legal status should be checked). Fertiliser doses are given only where a Maharashtra (MPKV, Rahuri) recommendation could be verified.",
+    "excluded_on_purpose": ["Streptomycin + Tetracycline (streptocycline)", "Diafenthiuron 50% WP on tomato (label row could not be tied unambiguously to the product in the source PDF)"]
+  },
+  "sources": {
+    "CIBRC_FUNG_2026": {"title": "Major Uses of Pesticides - Fungicides (Registered under the Insecticides Act, 1968), as on 30.09.2026", "publisher": "Central Insecticides Board & Registration Committee (CIB&RC), Directorate of Plant Protection, Quarantine & Storage, Govt. of India", "url": "https://ppqs.gov.in/sites/default/files/Fungicide%20MUP%20%20as%20on%2030.09.2026.pdf"},
+    "CIBRC_INSECT_2026": {"title": "Major Uses of Pesticides - Insecticides, as on 30.09.2026", "publisher": "CIB&RC, Govt. of India", "url": "https://ppqs.gov.in/sites/default/files/MUP%20%28insecticide%29%20%2030.09.2026.pdf"},
+    "CIBRC_BIOFUNG_2026": {"title": "Major Uses of Pesticides - Bio-fungicides, as on 30.09.2026", "publisher": "CIB&RC, Govt. of India", "url": "https://ppqs.gov.in/sites/default/files/3.%20bio%20fungicides%20MUP%20as%20on%2030.09.2026.pdf"},
+    "CIBRC_BIOINSECT_2026": {"title": "Major Uses of Pesticides - Bio-insecticides, as on 30.09.2026", "publisher": "CIB&RC, Govt. of India", "url": "https://ppqs.gov.in/sites/default/files/MUP%20%28bio%20insecticide%29%2030.09.2026.pdf"},
+    "CIBRC_BANNED_2026": {"title": "List of pesticides banned, refused registration and restricted in use (31.10.2026)", "publisher": "CIB&RC, Govt. of India", "url": "https://ppqs.gov.in/sites/default/files/list_of_pesticides_which_are_banned_refused_registration_and_restricted_in_use%20%2831.10.26%29.pdf"},
+    "MPKV_TOMATO": {"title": "Tomato Improvement Scheme - recommendations", "publisher": "Mahatma Phule Krishi Vidyapeeth (MPKV), Rahuri", "url": "https://mpkv.ac.in/Uploads/Research/20260819_123737_3fbf99aa75c9858af9fe7ad9fbe7faaf.pdf"},
+    "MPKV_VEGETABLE": {"title": "Vegetable research recommendations released in last 10 years", "publisher": "Mahatma Phule Krishi Vidyapeeth (MPKV), Rahuri", "url": "https://mpkv.ac.in/Uploads/Research/12.%20Vegetable_20200110053854.pdf"},
+    "MPKV_MAIZE": {"title": "Maize research recommendations released in last 10 years", "publisher": "Mahatma Phule Krishi Vidyapeeth (MPKV), Rahuri", "url": "https://mpkv.ac.in/Uploads/Research/5.%20Maize_20200110053602.pdf"},
+    "NRCG": {"title": "ICAR-National Research Centre for Grapes, Pune - advisories", "publisher": "ICAR-NRC Grapes, Pune (Maharashtra)", "url": "https://nrcgrapes.icar.gov.in/"}
+  },
+
+  "not_maharashtra_crops": ["Apple", "Blueberry", "Cherry", "Peach", "Raspberry"],
+
+  "fertilizer": {
+    "Tomato": {
+      "available": true,
+      "items": [
+        {"source": "MPKV_TOMATO", "text": {
+          "en": "Semi-determinate hybrids: 20 t FYM + 300 kg N, 150 kg P2O5 and 150 kg K2O per hectare. Give all FYM, P and K and half the N at transplanting; give the remaining N in three equal splits at 20-day intervals.",
+          "hi": "अर्ध-सीमित (सेमी-डिटर्मिनेट) संकर किस्में: प्रति हेक्टेयर 20 टन गोबर खाद (FYM) + 300 किग्रा N, 150 किग्रा P2O5 और 150 किग्रा K2O। रोपाई के समय पूरी गोबर खाद, पूरा P और K तथा आधा N दें; बचा हुआ N 20-20 दिन के अंतर पर तीन बराबर भागों में दें।",
+          "mr": "अर्ध-मर्यादित (सेमी-डिटरमिनेट) संकरित वाण: प्रति हेक्टर 20 टन शेणखत (FYM) + 300 किलो N, 150 किलो P2O5 आणि 150 किलो K2O. पुनर्लागवडीच्या वेळी संपूर्ण शेणखत, संपूर्ण P व K आणि अर्धा N द्या; उरलेला N 20 दिवसांच्या अंतराने तीन समान हप्त्यांत द्या."}},
+        {"source": "MPKV_TOMATO", "text": {
+          "en": "Improved variety Dhanshree: 20 t FYM + 200:100:100 kg N:P2O5:K2O per hectare, with the same timing (half N at transplanting, rest in three splits at 20-day intervals).",
+          "hi": "सुधारित किस्म धनश्री: प्रति हेक्टेयर 20 टन गोबर खाद + 200:100:100 किग्रा N:P2O5:K2O, उसी समय-सारणी के साथ (आधा N रोपाई के समय, बाकी 20 दिन के अंतर पर तीन भागों में)।",
+          "mr": "सुधारित वाण धनश्री: प्रति हेक्टर 20 टन शेणखत + 200:100:100 किलो N:P2O5:K2O, त्याच वेळापत्रकाने (अर्धा N पुनर्लागवडीच्या वेळी, उरलेला 20 दिवसांच्या अंतराने तीन हप्त्यांत)."}}
+      ]
+    },
+    "Potato": {
+      "available": true,
+      "items": [
+        {"source": "MPKV_VEGETABLE", "text": {
+          "en": "Rabi potato on medium-deep black soils: recommended dose 120:80:120 kg N:P2O5:K2O per hectare. With drip irrigation, MPKV recommends giving it as water-soluble fertiliser in 11 weekly splits.",
+          "hi": "मध्यम-गहरी काली मिट्टी में रबी आलू: अनुशंसित मात्रा 120:80:120 किग्रा N:P2O5:K2O प्रति हेक्टेयर। ड्रिप सिंचाई में MPKV इसे पानी में घुलनशील उर्वरक के रूप में 11 साप्ताहिक भागों में देने की सिफारिश करता है।",
+          "mr": "मध्यम खोल काळ्या जमिनीत रब्बी बटाटा: शिफारस केलेली मात्रा 120:80:120 किलो N:P2O5:K2O प्रति हेक्टर. ठिबक सिंचनात MPKV ही मात्रा पाण्यात विरघळणाऱ्या खतांच्या स्वरूपात 11 साप्ताहिक हप्त्यांत देण्याची शिफारस करते."}}
+      ]
+    },
+    "Corn (maize)": {
+      "available": true,
+      "items": [
+        {"source": "MPKV_MAIZE", "text": {
+          "en": "MPKV recommends 10 t FYM per hectare with N, P and K calculated from your soil test for the target yield (soil-test-based dose). Get a soil test or Soil Health Card first.",
+          "hi": "MPKV प्रति हेक्टेयर 10 टन गोबर खाद के साथ, लक्ष्य उपज के लिए मिट्टी परीक्षण के आधार पर गणना किए गए N, P और K की सिफारिश करता है। पहले मिट्टी परीक्षण या मृदा स्वास्थ्य कार्ड प्राप्त करें।",
+          "mr": "MPKV प्रति हेक्टर 10 टन शेणखतासोबत, लक्ष्य उत्पादनासाठी माती परीक्षणावर आधारित N, P आणि K देण्याची शिफारस करते. आधी माती परीक्षण किंवा मृदा आरोग्य पत्रिका मिळवा."}},
+        {"source": "MPKV_MAIZE", "text": {
+          "en": "On zinc-deficient shallow soils of the Sub-Montane Zone: zinc sulphate 25 kg/ha (incubated with 500 kg FYM for one week, applied before sowing) along with the soil-test-based dose.",
+          "hi": "उप-पर्वतीय क्षेत्र की जस्ता (जिंक) की कमी वाली उथली मिट्टी में: मिट्टी परीक्षण आधारित मात्रा के साथ जिंक सल्फेट 25 किग्रा/हेक्टेयर (500 किग्रा गोबर खाद के साथ एक सप्ताह रखकर, बुवाई से पहले)।",
+          "mr": "उप-पर्वतीय विभागातील जस्त (झिंक) कमतरता असलेल्या उथळ जमिनीत: माती परीक्षणावर आधारित मात्रेसोबत झिंक सल्फेट 25 किलो/हेक्टर (500 किलो शेणखतासोबत एक आठवडा मुरवून, पेरणीपूर्वी)."}}
+      ]
+    },
+    "Grape": {
+      "available": false,
+      "note": {
+        "en": "Grape nutrition in Maharashtra is planned from petiole and soil tests and differs with pruning stage. Follow the current schedule from ICAR-NRC Grapes, Pune, or your KVK.",
+        "hi": "महाराष्ट्र में अंगूर का पोषण पर्णवृंत (पेटिओल) और मिट्टी परीक्षण के आधार पर तय होता है और छँटाई की अवस्था के अनुसार बदलता है। ICAR-राष्ट्रीय अंगूर अनुसंधान केंद्र, पुणे या अपने KVK की वर्तमान अनुसूची का पालन करें।",
+        "mr": "महाराष्ट्रात द्राक्षाचे पोषण देठ (पेटिओल) व माती परीक्षणावर आधारित ठरवले जाते आणि छाटणीच्या अवस्थेनुसार बदलते. ICAR-राष्ट्रीय द्राक्ष संशोधन केंद्र, पुणे किंवा आपल्या KVK चे सध्याचे वेळापत्रक पाळा."},
+      "source": "NRCG"
+    }
+  },
+
+  "classes": {
+    "Tomato Early blight leaf": {
+      "fertilizer_crop": "Tomato",
+      "chemical": [
+        {"product": "Mancozeb 75% WG", "type": "fungicide", "label": "Tomato - Early blight", "dose_ha": "1000 g", "water_l_ha": "500", "per_l": [2, 2], "unit": "g", "phi_days": "5-6", "source": "CIBRC_FUNG_2026", "page": 18},
+        {"product": "Azoxystrobin 23% SC", "type": "fungicide", "label": "Tomato - Early & Late blight", "dose_ha": "500 ml", "water_l_ha": "500", "per_l": [1, 1], "unit": "ml", "phi_days": "3", "source": "CIBRC_FUNG_2026", "page": 2},
+        {"product": "Copper oxychloride 50% WP", "type": "fungicide", "label": "Tomato - Early blight", "dose_ha": "2.5 kg", "water_l_ha": "750-1000", "per_l": [2.5, 3.3], "unit": "g", "phi_days": "", "source": "CIBRC_FUNG_2026", "page": 8},
+        {"product": "Fluxapyroxad 250 g/l + Pyraclostrobin 250 g/l SC", "type": "fungicide", "label": "Tomato - Early blight, Septoria leaf spot", "dose_ha": "200-250 ml", "water_l_ha": "500", "per_l": [0.4, 0.5], "unit": "ml", "phi_days": "10", "source": "CIBRC_FUNG_2026", "page": 65}
+      ],
+      "organic": [
+        {"product": "Bacillus subtilis 1.50% LF", "type": "biofungicide", "label": "Tomato - Early blight", "dose_ha": "3.0 L (foliar spray)", "water_l_ha": "500", "per_l": [6, 6], "unit": "ml", "phi_days": "", "source": "CIBRC_BIOFUNG_2026", "page": 3,
+         "note": {"en": "Also registered as seed treatment: 10 ml per kg of seed.", "hi": "बीज उपचार के लिए भी पंजीकृत: 10 मिली प्रति किग्रा बीज।", "mr": "बीजप्रक्रियेसाठीही नोंदणीकृत: 10 मिली प्रति किलो बियाणे."}},
+        {"product": "Pseudomonas fluorescens 1.75% WP", "type": "biofungicide", "label": "Tomato - Early blight (seed treatment)", "dose_ha": "", "water_l_ha": "", "per_l": null, "unit": "", "phi_days": "", "source": "CIBRC_BIOFUNG_2026", "page": 3,
+         "note": {"en": "Seed treatment: 5 g per kg of seed. Coat seeds evenly, dry in shade and sow.", "hi": "बीज उपचार: 5 ग्राम प्रति किग्रा बीज। बीजों पर समान रूप से लेप करें, छाया में सुखाकर बोएँ।", "mr": "बीजप्रक्रिया: 5 ग्रॅम प्रति किलो बियाणे. बियाण्यांवर समान लेप करा, सावलीत वाळवून पेरा."}}
+      ]
+    },
+    "Tomato Septoria leaf spot": {
+      "fertilizer_crop": "Tomato",
+      "chemical": [
+        {"product": "Fluxapyroxad 250 g/l + Pyraclostrobin 250 g/l SC", "type": "fungicide", "label": "Tomato - Early blight, Septoria leaf spot", "dose_ha": "200-250 ml", "water_l_ha": "500", "per_l": [0.4, 0.5], "unit": "ml", "phi_days": "10", "source": "CIBRC_FUNG_2026", "page": 65},
+        {"product": "Azoxystrobin 25% + Boscalid 35% WG", "type": "fungicide", "label": "Tomato - Early blight and Septoria leaf spot", "dose_ha": "500 g", "water_l_ha": "500", "per_l": [1, 1], "unit": "g", "phi_days": "10", "source": "CIBRC_FUNG_2026", "page": 45}
+      ],
+      "organic": [],
+      "organic_reason": "no_biological"
+    },
+    "Tomato leaf late blight": {
+      "fertilizer_crop": "Tomato",
+      "chemical": [
+        {"product": "Cymoxanil 8% + Mancozeb 64% WP", "type": "fungicide", "label": "Tomato - Late blight", "dose_ha": "1500 g", "water_l_ha": "500-750", "per_l": [2, 3], "unit": "g", "phi_days": "10", "source": "CIBRC_FUNG_2026", "page": 60},
+        {"product": "Mandipropamid 23.4% SC", "type": "fungicide", "label": "Tomato - Late blight", "dose_ha": "0.8 ml per litre", "water_l_ha": "500", "per_l": [0.8, 0.8], "unit": "ml", "phi_days": "5", "source": "CIBRC_FUNG_2026", "page": 19},
+        {"product": "Azoxystrobin 23% SC", "type": "fungicide", "label": "Tomato - Early & Late blight", "dose_ha": "500 ml", "water_l_ha": "500", "per_l": [1, 1], "unit": "ml", "phi_days": "3", "source": "CIBRC_FUNG_2026", "page": 2},
+        {"product": "Mancozeb 75% WP", "type": "fungicide", "label": "Tomato - Late blight, Buckeye rot, Leaf spot", "dose_ha": "1.5-2 kg", "water_l_ha": "750", "per_l": [2, 2.7], "unit": "g", "phi_days": "", "source": "CIBRC_FUNG_2026", "page": 18,
+         "note": {"en": "Protective (contact) fungicide - most useful before or at the very start of infection.", "hi": "सुरक्षात्मक (संपर्क) फफूंदनाशक - संक्रमण से पहले या बिल्कुल शुरुआत में सबसे उपयोगी।", "mr": "संरक्षक (स्पर्शजन्य) बुरशीनाशक - संसर्गापूर्वी किंवा अगदी सुरुवातीला सर्वाधिक उपयुक्त."}}
+      ],
+      "organic": [],
+      "organic_reason": "no_biological"
+    },
+    "Tomato leaf bacterial spot": {
+      "fertilizer_crop": "Tomato",
+      "chemical": [
+        {"product": "Thiophanate methyl 38% + Kasugamycin 2.21% SC", "type": "fungicide_bactericide", "label": "Tomato - Powdery mildew & Bacterial leaf spot", "dose_ha": "1000-1250 ml", "water_l_ha": "375-500", "per_l": [2, 3.3], "unit": "ml", "phi_days": "7", "source": "CIBRC_FUNG_2026", "page": 88}
+      ],
+      "chemical_note": {
+        "en": "Streptomycin + tetracycline (streptocycline) is not recommended here: the Government of India has proposed prohibiting these antibiotics in agriculture because of antibiotic resistance.",
+        "hi": "स्ट्रेप्टोमाइसिन + टेट्रासाइक्लिन (स्ट्रेप्टोसाइक्लिन) की यहाँ सिफारिश नहीं की गई है: एंटीबायोटिक प्रतिरोध के कारण भारत सरकार ने कृषि में इन एंटीबायोटिक के उपयोग पर रोक का प्रस्ताव दिया है।",
+        "mr": "स्ट्रेप्टोमायसिन + टेट्रासायक्लिन (स्ट्रेप्टोसायक्लिन) ची येथे शिफारस केलेली नाही: प्रतिजैविक प्रतिकारामुळे भारत सरकारने शेतीत या प्रतिजैविकांच्या वापरावर बंदीचा प्रस्ताव दिला आहे."},
+      "organic": [],
+      "organic_reason": "no_biological"
+    },
+    "Tomato leaf mosaic virus": {
+      "fertilizer_crop": "Tomato",
+      "chemical": [],
+      "chemical_reason": "virus_no_cure",
+      "organic": [],
+      "organic_reason": "virus_no_cure"
+    },
+    "Tomato leaf yellow virus": {
+      "fertilizer_crop": "Tomato",
+      "chemical_note": {
+        "en": "These insecticides control the whitefly that spreads the virus. They cannot cure plants that are already infected.",
+        "hi": "ये कीटनाशक उस सफेद मक्खी को नियंत्रित करते हैं जो विषाणु फैलाती है। ये पहले से संक्रमित पौधों को ठीक नहीं कर सकते।",
+        "mr": "ही कीटकनाशके विषाणू पसरवणाऱ्या पांढऱ्या माशीचे नियंत्रण करतात. आधीच बाधित झालेली रोपे ती बरी करू शकत नाहीत."},
+      "chemical": [
+        {"product": "Imidacloprid 17.8% SL", "type": "insecticide", "label": "Tomato - Whitefly", "dose_ha": "150-175 ml", "water_l_ha": "500", "per_l": [0.3, 0.35], "unit": "ml", "phi_days": "3", "source": "CIBRC_INSECT_2026", "page": 36},
+        {"product": "Thiamethoxam 25% WG", "type": "insecticide", "label": "Tomato (foliar application) - Whitefly", "dose_ha": "200 g", "water_l_ha": "500", "per_l": [0.4, 0.4], "unit": "g", "phi_days": "5", "source": "CIBRC_INSECT_2026", "page": 52},
+        {"product": "Spiromesifen 22.9% SC", "type": "insecticide", "label": "Tomato - Whiteflies & Mites", "dose_ha": "625 ml", "water_l_ha": "500", "per_l": [1.25, 1.25], "unit": "ml", "phi_days": "3", "source": "CIBRC_INSECT_2026", "page": 48}
+      ],
+      "organic": [
+        {"product": "Azadirachtin 5% w/w (neem extract concentrate)", "type": "bioinsecticide", "label": "Tomato - Aphids, Whitefly, Fruit borer", "dose_ha": "200 (g/ml of product)", "water_l_ha": "400", "per_l": [0.5, 0.5], "unit": "g/ml", "phi_days": "5", "source": "CIBRC_BIOINSECT_2026", "page": 3},
+        {"product": "Verticillium lecanii 1.50% LF", "type": "bioinsecticide", "label": "Tomato - Whitefly (Bemisia tabaci)", "dose_ha": "2000 ml (foliar spray)", "water_l_ha": "500", "per_l": [4, 4], "unit": "ml", "phi_days": "", "source": "CIBRC_BIOINSECT_2026", "page": 13},
+        {"practice": true, "source": "MPKV_VEGETABLE", "text": {
+          "en": "Yellow sticky traps: install 2 traps per 50-100 m2 to monitor and trap whiteflies (part of the MPKV-recommended tomato pest-management module).",
+          "hi": "पीले चिपचिपे ट्रैप: सफेद मक्खी की निगरानी और पकड़ने के लिए प्रति 50-100 वर्ग मीटर में 2 ट्रैप लगाएँ (MPKV द्वारा अनुशंसित टमाटर कीट-प्रबंधन मॉड्यूल का हिस्सा)।",
+          "mr": "पिवळे चिकट सापळे: पांढऱ्या माशीच्या निरीक्षणासाठी व पकडण्यासाठी प्रति 50-100 चौ.मी. 2 सापळे लावा (MPKV ने शिफारस केलेल्या टोमॅटो कीड-व्यवस्थापन मॉड्यूलचा भाग)."}}
+      ]
+    },
+    "Tomato mold leaf": {
+      "fertilizer_crop": "Tomato",
+      "chemical": [],
+      "chemical_reason": "no_label_claim",
+      "organic": [],
+      "organic_reason": "no_biological"
+    },
+    "Potato leaf early blight": {
+      "fertilizer_crop": "Potato",
+      "chemical": [
+        {"product": "Mancozeb 75% WP", "type": "fungicide", "label": "Potato - Late blight, Early blight", "dose_ha": "1.5-2 kg", "water_l_ha": "750", "per_l": [2, 2.7], "unit": "g", "phi_days": "", "source": "CIBRC_FUNG_2026", "page": 18},
+        {"product": "Copper oxychloride 50% WP", "type": "fungicide", "label": "Potato - Early blight", "dose_ha": "2.5 kg", "water_l_ha": "750-1000", "per_l": [2.5, 3.3], "unit": "g", "phi_days": "", "source": "CIBRC_FUNG_2026", "page": 8},
+        {"product": "Chlorothalonil 75% WP", "type": "fungicide", "label": "Potato - Early & Late blight", "dose_ha": "0.875-1.25 kg", "water_l_ha": "600-800", "per_l": [1.1, 2.1], "unit": "g", "phi_days": "14", "source": "CIBRC_FUNG_2026", "page": 7}
+      ],
+      "organic": [],
+      "organic_reason": "no_biological"
+    },
+    "Potato leaf late blight": {
+      "fertilizer_crop": "Potato",
+      "chemical": [
+        {"product": "Metalaxyl-M 4% + Mancozeb 64% WP", "type": "fungicide", "label": "Potato - Late blight", "dose_ha": "2500 g (0.25%)", "water_l_ha": "500-1000", "per_l": [2.5, 2.5], "unit": "g", "phi_days": "24", "source": "CIBRC_FUNG_2026", "page": 73},
+        {"product": "Cymoxanil 8% + Mancozeb 64% WP", "type": "fungicide", "label": "Potato - Late blight", "dose_ha": "1500 g", "water_l_ha": "500-750", "per_l": [2, 3], "unit": "g", "phi_days": "10", "source": "CIBRC_FUNG_2026", "page": 60},
+        {"product": "Mancozeb 75% WP", "type": "fungicide", "label": "Potato - Late blight, Early blight", "dose_ha": "1.5-2 kg", "water_l_ha": "750", "per_l": [2, 2.7], "unit": "g", "phi_days": "", "source": "CIBRC_FUNG_2026", "page": 18,
+         "note": {"en": "Protective (contact) fungicide - most useful before or at the very start of infection.", "hi": "सुरक्षात्मक (संपर्क) फफूंदनाशक - संक्रमण से पहले या बिल्कुल शुरुआत में सबसे उपयोगी।", "mr": "संरक्षक (स्पर्शजन्य) बुरशीनाशक - संसर्गापूर्वी किंवा अगदी सुरुवातीला सर्वाधिक उपयुक्त."}}
+      ],
+      "organic": [],
+      "organic_reason": "no_biological"
+    },
+    "Corn leaf blight": {
+      "fertilizer_crop": "Corn (maize)",
+      "chemical": [
+        {"product": "Mancozeb 75% WP", "type": "fungicide", "label": "Maize - Leaf blight, Downy mildew", "dose_ha": "1.5-2 kg", "water_l_ha": "750", "per_l": [2, 2.7], "unit": "g", "phi_days": "", "source": "CIBRC_FUNG_2026", "page": 18},
+        {"product": "Pyraclostrobin 20% WG", "type": "fungicide", "label": "Corn - Turcicum leaf blight", "dose_ha": "500 g", "water_l_ha": "500", "per_l": [1, 1], "unit": "g", "phi_days": "40", "source": "CIBRC_FUNG_2026", "page": 26},
+        {"product": "Kresoxim-methyl 44.3% SC", "type": "fungicide", "label": "Maize - Turcicum leaf blight, Rust", "dose_ha": "500 ml", "water_l_ha": "500", "per_l": [1, 1], "unit": "ml", "phi_days": "25", "source": "CIBRC_FUNG_2026", "page": 17}
+      ],
+      "organic": [],
+      "organic_reason": "no_biological"
+    },
+    "Corn rust leaf": {
+      "fertilizer_crop": "Corn (maize)",
+      "chemical": [
+        {"product": "Kresoxim-methyl 44.3% SC", "type": "fungicide", "label": "Maize - Turcicum leaf blight, Rust", "dose_ha": "500 ml", "water_l_ha": "500", "per_l": [1, 1], "unit": "ml", "phi_days": "25", "source": "CIBRC_FUNG_2026", "page": 17},
+        {"product": "Fluxapyroxad 167 g/l + Pyraclostrobin 333 g/l SC", "type": "fungicide", "label": "Maize - Turcicum leaf blight, Common rust", "dose_ha": "300 ml", "water_l_ha": "500", "per_l": [0.6, 0.6], "unit": "ml", "phi_days": "41", "source": "CIBRC_FUNG_2026", "page": 66}
+      ],
+      "organic": [],
+      "organic_reason": "no_biological"
+    },
+    "Corn Gray leaf spot": {
+      "fertilizer_crop": "Corn (maize)",
+      "chemical": [],
+      "chemical_reason": "no_label_claim",
+      "organic": [],
+      "organic_reason": "no_biological"
+    },
+    "Bell_pepper leaf spot": {
+      "fertilizer_crop": "Bell pepper",
+      "chemical_note": {
+        "en": "These label claims are for chilli, which is the same plant species (Capsicum annuum) as capsicum / bell pepper. Confirm their use on capsicum with your KVK.",
+        "hi": "ये लेबल दावे मिर्च के लिए हैं, जो शिमला मिर्च की ही प्रजाति (Capsicum annuum) है। शिमला मिर्च पर इनके उपयोग की पुष्टि अपने KVK से करें।",
+        "mr": "हे लेबल दावे मिरचीसाठी आहेत, जी ढोबळी मिरचीचीच प्रजाती (Capsicum annuum) आहे. ढोबळी मिरचीवर यांच्या वापराची खात्री आपल्या KVK कडून करा."},
+      "chemical": [
+        {"product": "Copper oxychloride 50% WP", "type": "fungicide", "label": "Chillies - Leaf spot", "dose_ha": "2.5 kg", "water_l_ha": "750-1000", "per_l": [2.5, 3.3], "unit": "g", "phi_days": "", "source": "CIBRC_FUNG_2026", "page": 8},
+        {"product": "Kasugamycin 3% SL", "type": "fungicide_bactericide", "label": "Chilli - Bacterial leaf spot, Cercospora leaf spot & Die-back", "dose_ha": "1000-1250 ml", "water_l_ha": "375-500", "per_l": [2, 3.3], "unit": "ml", "phi_days": "5", "source": "CIBRC_FUNG_2026", "page": 15}
+      ],
+      "organic": [
+        {"product": "Cymbopogon plant extract EC (Geraniol 1% w/w min.)", "type": "biofungicide", "label": "Chilli - Bacterial leaf spot (Xanthomonas vesicatoria)", "dose_ha": "1000 ml", "water_l_ha": "500", "per_l": [2, 2], "unit": "ml", "phi_days": "10", "source": "CIBRC_BIOFUNG_2026", "page": 2}
+      ]
+    },
+    "Squash Powdery mildew leaf": {
+      "fertilizer_crop": "Squash",
+      "chemical": [
+        {"product": "Carbendazim 50% WP", "type": "fungicide", "label": "Cucurbits - Powdery mildew", "dose_ha": "300 g", "water_l_ha": "600", "per_l": [0.5, 0.5], "unit": "g", "phi_days": "", "source": "CIBRC_FUNG_2026", "page": 6},
+        {"product": "Metrafenone 500 g/l SC", "type": "fungicide", "label": "Cucumber - Powdery mildew", "dose_ha": "250 ml", "water_l_ha": "500", "per_l": [0.5, 0.5], "unit": "ml", "phi_days": "7", "source": "CIBRC_FUNG_2026", "page": 22,
+         "note": {"en": "Label claim is for cucumber. Confirm use on squash / pumpkin with your KVK.", "hi": "लेबल दावा खीरे के लिए है। स्क्वैश / कद्दू पर उपयोग की पुष्टि अपने KVK से करें।", "mr": "लेबल दावा काकडीसाठी आहे. स्क्वॉश / भोपळ्यावर वापराची खात्री आपल्या KVK कडून करा."}}
+      ],
+      "organic": [
+        {"product": "Ampelomyces quisqualis 2.0% WP", "type": "biofungicide", "label": "Cucumber - Powdery mildew", "dose_ha": "5.0 kg", "water_l_ha": "500", "per_l": [10, 10], "unit": "g", "phi_days": "", "source": "CIBRC_BIOFUNG_2026", "page": 2,
+         "note": {"en": "Label claim is for cucumber. Confirm use on squash / pumpkin with your KVK.", "hi": "लेबल दावा खीरे के लिए है। स्क्वैश / कद्दू पर उपयोग की पुष्टि अपने KVK से करें।", "mr": "लेबल दावा काकडीसाठी आहे. स्क्वॉश / भोपळ्यावर वापराची खात्री आपल्या KVK कडून करा."}}
+      ]
+    },
+    "grape leaf black rot": {
+      "fertilizer_crop": "Grape",
+      "chemical": [],
+      "chemical_reason": "grape_black_rot",
+      "organic": [],
+      "organic_reason": "no_biological"
+    },
+    "Apple Scab Leaf": {"fertilizer_crop": "Apple", "not_maharashtra": true, "chemical": [], "organic": []},
+    "Apple rust leaf": {"fertilizer_crop": "Apple", "not_maharashtra": true, "chemical": [], "organic": []}
+  }
+}

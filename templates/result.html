@@ -46,4 +46,37 @@
     <article class="card info-card info-wide" id="cardMissing" hidden><p id="infoMissing"></p></article>
     <article class="card info-card info-wide small-print" id="cardRefs" hidden><h4 data-i18n="result_references">Information sources</h4><p id="infoRefs" class="muted small"></p></article>
   </div>
+
+  <!-- Maharashtra treatment & fertiliser guide (only for confident results) -->
+  <section class="treat-wrap" id="treatPanel" hidden>
+    <h2 class="treat-title"><svg class="ic"><use href="#i-shield"/></svg><span data-i18n="tr_title">Treatment and fertiliser guide (Maharashtra)</span></h2>
+    <div class="alert alert-warn"><svg class="ic"><use href="#i-alert"/></svg><span data-i18n="tr_review_banner"></span></div>
+
+    <div class="treat-block" id="treatDisease">
+      <h3><span class="tbadge tbadge-chem"></span><span data-i18n="tr_chemical_title">Chemical control</span></h3>
+      <p class="treat-note" id="chemNote" hidden></p>
+      <div class="product-grid" id="chemList"></div>
+      <p class="treat-reason" id="chemReason" hidden></p>
+
+      <h3><span class="tbadge tbadge-org"></span><span data-i18n="tr_organic_title">Organic / biological control</span></h3>
+      <div class="product-grid" id="orgList"></div>
+      <p class="treat-reason" id="orgReason" hidden></p>
+      <p class="muted small" data-i18n="tr_calc_note"></p>
+    </div>
+
+    <div class="card treat-fert">
+      <h3><svg class="ic"><use href="#i-leaf"/></svg><span data-i18n="tr_fertilizer_title">Fertiliser guide (general)</span></h3>
+      <ul id="fertList"></ul>
+      <p class="treat-reason" id="fertReason" hidden></p>
+      <p class="note" data-i18n="tr_fertilizer_note"></p>
+    </div>
+
+    <div class="card treat-safety" id="treatSafety">
+      <h3><svg class="ic"><use href="#i-alert"/></svg><span data-i18n="safety_title">Safe use of pesticides</span></h3>
+      <ol>
+        <li data-i18n="safety_1"></li><li data-i18n="safety_2"></li><li data-i18n="safety_3"></li>
+        <li data-i18n="safety_4"></li><li data-i18n="safety_5"></li>
+      </ol>
+    </div>
+  </section>
 </div>

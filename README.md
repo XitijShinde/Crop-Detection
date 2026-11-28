@@ -2,7 +2,7 @@
 
 Kheti Check is a local web application that screens crop leaf photographs for diseases. You upload one photo of a leaf. The app checks the image, runs a trained deep-learning model and shows the crop, the condition (a disease or a healthy leaf) and the model's confidence. It also shows symptoms, prevention and management guidance in **English, Hindi or Marathi**. When the model is not sure, it says so and gives no diagnosis.
 
-> Kheti Check is a screening aid, not a laboratory diagnosis. Specific pesticides and doses must come from a local agricultural expert or Krishi Vigyan Kendra (KVK).
+> Kheti Check is a screening aid, not a laboratory diagnosis. The Maharashtra treatment guide (pesticide doses from official CIB&RC label claims, MPKV fertiliser doses) has **not yet been reviewed by an agronomist**. Users must follow the product label and confirm with their local Krishi Vigyan Kendra (KVK).
 
 ---
 
@@ -31,6 +31,11 @@ An internet connection is needed only for the first-time installation and for th
 
 ---
 
+### Using it from phones or deploying it
+To use the app from phones on the same Wi-Fi, or to put it on a public server with HTTPS, see **`deploy/DEPLOYMENT.md`**. Ready-made server config files are in `deploy/`.
+
+---
+
 ## 2. What the app does
 
 | Route | Purpose |
@@ -52,6 +57,14 @@ An internet connection is needed only for the first-time installation and for th
    - **Confidence threshold:** the top softmax probability must reach the threshold.
    - Both thresholds were selected on **validation data only**.
 4. **Knowledge base** (`data/disease_information.json`): verified, non-chemical guidance in 3 languages. If a class has no entry, the app shows a safe fallback that tells the user to consult a KVK. Uncertain results never show disease-specific advice.
+5. **Maharashtra treatment and fertiliser guide** (`data/treatment_recommendations.json`, `src/treatment.py`). Shown only for confident results.
+   - **Chemical control:** products with a Government of India CIB&RC label claim for that crop and disease. Each shows the label dose per hectare, the spray water, approximate amounts per litre and per 15-litre pump, the pre-harvest waiting period, and the source PDF with page number.
+   - **Organic / biological control:** registered biological products and MPKV practices, such as yellow sticky traps for whitefly.
+   - **General fertiliser guide:** MPKV Rahuri doses for tomato and potato, and the soil-test-based maize recommendation. Other crops show "follow your soil test / KVK".
+   - **Safe-use rules for pesticides.**
+   - **Where nothing applies** (virus diseases, no label claim, crops not grown in Maharashtra), the app explains why instead of suggesting a product.
+   - **Excluded on purpose:** streptocycline (an antibiotic) is never suggested.
+   - See `reports/treatment_sources.md` for sources and verification.
 
 The ML model is the only authority for the crop and disease prediction. No chatbot or LLM is involved.
 
@@ -162,6 +175,7 @@ Full results are in `reports/evaluation_report.md`, `confusion_matrix.png`, `cla
 - PlantDoc is small and noisy: 31 duplicate photos are filed under conflicting labels. Similar diseases, such as early vs. late blight or gray leaf spot vs. leaf blight, are confused most often.
 - PlantDoc has no negative examples. The domain gate rejected every unrelated test photo, but it cannot be guaranteed for every non-leaf image. Plant-like scenes are the most likely to slip through.
 - The app sees only one leaf photo. It cannot assess the field, roots, weather or crop history.
+- **Treatment guide:** the guide covers Maharashtra only, its doses are copied from CIB&RC label claims as of 30.09.2026, and it has not yet been reviewed by an agronomist. Capsicum and squash use label claims for chilli and cucumber, which the app says explicitly. Fertiliser doses for capsicum, squash, soybean and strawberry are not yet included because no verified Maharashtra source was found.
 - **Licence caveat:** PlantDoc is CC BY 4.0, but its images were collected from the internet. The dataset licence may not settle the copyright of every image. **Review this before any commercial distribution.** The evaluation-only Commons images in `tests/data/` have their own licences, recorded in `sources.csv`.
 
 ---
@@ -183,7 +197,7 @@ Useful `train.py` options are `--epochs`, `--batch-size`, `--lr`, `--patience`, 
 
 ## 7. Tests
 
-`python -m pytest tests` runs 40 tests, covering:
+`python -m pytest tests` runs 49 tests, covering:
 
 - model loading and class-name mapping
 - valid, invalid and corrupted uploads
@@ -193,15 +207,16 @@ Useful `train.py` options are `--epochs`, `--batch-size`, `--lr`, `--patience`, 
 - translation completeness and language switching data
 - startup without a model
 - the full upload → result flow, for both a real leaf and a lake photo
+- treatment-guide sourcing, the per-litre arithmetic, the antibiotic exclusion, and that uncertain results never receive treatment
 
 ## 8. Project structure
 
 ```
 app.py                 Flask app (routes, error handling)
 START.bat / STOP.bat   Windows start / stop
-src/                   model.py, predictor.py, image_validation.py, disease_information.py
+src/                   model.py, predictor.py, image_validation.py, disease_information.py, treatment.py
 training/              prepare_dataset.py, train.py, evaluate.py, fetch_external_eval_images.py
-data/                  disease_information.json, translations/{en,hi,mr}.json
+data/                  disease_information.json, treatment_recommendations.json, translations/{en,hi,mr}.json
 templates/             base.html, index.html, result.html, about.html
 static/                css/style.css, js/script.js, images/
 models/                trained model and calibration
