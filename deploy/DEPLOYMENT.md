@@ -114,11 +114,14 @@ At ~80 ms per photo, one 2-vCPU server handles roughly 10 analyses per second at
 
 ---
 
-## Option C - Managed platform (Render, Railway, etc.)
+## Option C - Render free plan (ready to use)
+The app now runs with lightweight ONNX models, which use about 140 MB of memory, so it fits Render's free plan. Follow **`deploy/RENDER_FREE.md`**.
+
+## Option D - Other managed platforms (Railway, etc.)
 These run `python app.py` from your Git repository with no server administration.
 
 - Set environment variable `KHETI_HOST=0.0.0.0`. Set `KHETI_PORT` to the port the platform provides.
-- Choose a plan with **at least 1 GB RAM**. Free 512 MB tiers are too small, since the app uses about 510 MB.
+- With the ONNX backend (`KHETI_BACKEND=onnx`, install `requirements-render.txt`) the app needs only ~140 MB of memory, so 512 MB plans are enough.
 - Free tiers often sleep when idle, so the first visit after a pause is slow.
 
 **Not suitable:** serverless functions (AWS Lambda, Vercel). The PyTorch package is too large and cold starts are slow.

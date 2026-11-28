@@ -1,0 +1,7 @@
+# Minimal runtime dependencies for hosting (e.g. Render free tier).
+# No PyTorch / OpenCV: the app runs the exported ONNX models with ONNX Runtime.
+flask>=3.0,<4
+waitress>=3.0
+onnxruntime>=1.17
+pillow>=10.0
+numpy>=1.24

@@ -1,0 +1,19 @@
+# Render Blueprint - Kheti Check on the free plan.
+# Render dashboard -> New -> Blueprint -> select this GitHub repository.
+services:
+  - type: web
+    name: kheticheck
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-render.txt
+    startCommand: python app.py
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: KHETI_HOST
+        value: "0.0.0.0"
+      - key: KHETI_BACKEND
+        value: "onnx"
+      - key: KHETI_THREADS
+        value: "1"

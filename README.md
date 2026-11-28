@@ -32,7 +32,7 @@ An internet connection is needed only for the first-time installation and for th
 ---
 
 ### Using it from phones or deploying it
-To use the app from phones on the same Wi-Fi, or to put it on a public server with HTTPS, see **`deploy/DEPLOYMENT.md`**. Ready-made server config files are in `deploy/`.
+To use the app from phones on the same Wi-Fi, or to put it on a public server with HTTPS, see **`deploy/DEPLOYMENT.md`**. Ready-made server config files are in `deploy/`. To host it free on Render, follow **`deploy/RENDER_FREE.md`**.
 
 ---
 

@@ -36,6 +36,26 @@ def _load_json(path: Path, default):
         return default
 
 
+def load_predictor(models_dir: Path):
+    """KHETI_BACKEND = onnx | torch | auto (default).
+    auto: ONNX Runtime when the exported .onnx models and onnxruntime are available
+    (lighter: no PyTorch needed, fits small servers), otherwise PyTorch."""
+    backend = os.environ.get("KHETI_BACKEND", "auto").lower()
+    if backend in ("auto", "onnx"):
+        try:
+            from src.onnx_predictor import OnnxPredictor
+            p = OnnxPredictor(models_dir)
+            log.info("Model backend: ONNX Runtime")
+            return p
+        except Exception as exc:
+            if backend == "onnx":
+                raise
+            log.info("ONNX backend unavailable (%s); using PyTorch", exc)
+    from src.predictor import Predictor
+    log.info("Model backend: PyTorch")
+    return Predictor(models_dir)
+
+
 def create_app(models_dir: Path | None = None, predictor=None) -> Flask:
     app = Flask(__name__)
     app.config["MAX_CONTENT_LENGTH"] = MAX_FILE_BYTES + 512 * 1024  # file limit + form overhead
@@ -45,8 +65,7 @@ def create_app(models_dir: Path | None = None, predictor=None) -> Flask:
     state = {"predictor": predictor, "error": None}
     if predictor is None:
         try:
-            from src.predictor import Predictor
-            state["predictor"] = Predictor(models_dir)
+            state["predictor"] = load_predictor(models_dir)
         except Exception as exc:  # keep the website up and report via /health
             state["error"] = str(exc)
             log.error("Model could not be loaded: %s", exc)
@@ -156,7 +175,8 @@ def create_app(models_dir: Path | None = None, predictor=None) -> Flask:
 
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
-    port = int(os.environ.get("KHETI_PORT", "5000"))
+    # KHETI_PORT for local use; PORT is set automatically by hosts such as Render.
+    port = int(os.environ.get("KHETI_PORT") or os.environ.get("PORT") or "5000")
     # 127.0.0.1 = this computer only (default). Set KHETI_HOST=0.0.0.0 to serve other devices (LAN / server).
     host = os.environ.get("KHETI_HOST", "127.0.0.1")
     application = create_app()

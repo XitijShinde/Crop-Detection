@@ -4,7 +4,6 @@ from __future__ import annotations
 import io
 from dataclasses import dataclass
 
-import cv2
 import numpy as np
 from PIL import Image, ImageOps, UnidentifiedImageError
 
@@ -66,15 +65,22 @@ def validate_image_bytes(raw: bytes, filename: str = "") -> ValidatedImage:
     return ValidatedImage(img, w, h)
 
 
+def _laplacian_var(gray: np.ndarray) -> float:
+    """Variance of the 3x3 Laplacian (same kernel and reflect-101 border as cv2.Laplacian ksize=1)."""
+    g = np.pad(gray.astype(np.float64), 1, mode="reflect")
+    lap = g[:-2, 1:-1] + g[2:, 1:-1] + g[1:-1, :-2] + g[1:-1, 2:] - 4.0 * g[1:-1, 1:-1]
+    return float(lap.var())
+
+
 def check_usable(img: Image.Image) -> None:
     """Reject blank, almost uniform, extremely dark/bright or extremely blurred images."""
     small = img.copy()
     small.thumbnail((512, 512))
-    gray = cv2.cvtColor(np.asarray(small), cv2.COLOR_RGB2GRAY)
+    gray = np.asarray(small.convert("L"))
     if gray.std() < 6.0:
         raise ValidationError("err_blank")
     mean = gray.mean()
     if mean < 12 or mean > 248:
         raise ValidationError("err_too_dark_or_bright")
-    if cv2.Laplacian(gray, cv2.CV_64F).var() < 4.0:
+    if _laplacian_var(gray) < 4.0:
         raise ValidationError("err_too_blurry")

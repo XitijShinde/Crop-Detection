@@ -4,3 +4,7 @@ __pycache__/
 .pytest_cache/
 .kheticheck.pid
 server.log
+
+# Large / third-party data - not needed to run the website
+dataset/
+tests/data/
