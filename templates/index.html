@@ -1,0 +1,151 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy reveal">
+      <span class="pill"><svg class="ic"><use href="#i-leaf"/></svg><span data-i18n="hero_badge">AI crop health check</span></span>
+      <h1 data-i18n="hero_title">Spot crop leaf diseases from a single photo</h1>
+      <p class="lead" data-i18n="hero_subtitle">Upload a clear photograph of a crop leaf.</p>
+      <div class="hero-actions">
+        <a href="#diagnose" class="btn btn-primary btn-lg"><svg class="ic"><use href="#i-camera"/></svg><span data-i18n="hero_cta">Check a leaf now</span></a>
+        <a href="#crops" class="btn btn-ghost btn-lg" data-i18n="hero_secondary">See supported crops</a>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>{{ n_classes }}</dt><dd data-i18n="hero_stat_classes">leaf conditions</dd></div>
+        <div><dt>{{ n_crops }}</dt><dd data-i18n="hero_stat_crops">crops</dd></div>
+        <div><dt>3</dt><dd data-i18n="hero_stat_langs">languages</dd></div>
+      </dl>
+    </div>
+    <div class="hero-visual reveal" aria-hidden="true">
+      <div class="scan-card">
+        <div class="scan-leaf">
+          <img src="{{ url_for('static', filename='images/hero-leaf.svg') }}" alt="">
+          <span class="scan-line"></span>
+          <span class="spot s1"></span><span class="spot s2"></span><span class="spot s3"></span>
+        </div>
+        <div class="scan-result">
+          <div class="scan-row"><span class="dot dot-ok"></span><b data-i18n="result_crop">Crop</b><i class="skel w60"></i></div>
+          <div class="scan-row"><span class="dot dot-warn"></span><b data-i18n="result_condition">Condition</b><i class="skel w40"></i></div>
+          <div class="meter"><span class="meter-anim"></span></div>
+          <small><span data-i18n="result_symptoms">Symptoms</span> · <span data-i18n="result_prevention">Prevention</span></small>
+        </div>
+      </div>
+      <div class="float-chip chip-a"><svg class="ic"><use href="#i-shield"/></svg> EfficientNet-B0</div>
+      <div class="float-chip chip-b"><svg class="ic"><use href="#i-globe"/></svg> EN · हि · म</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 data-i18n="how_title">How it works</h2>
+      <p data-i18n="how_subtitle">Three simple steps from photo to guidance.</p>
+    </div>
+    <div class="steps">
+      <article class="card step reveal"><span class="step-num">1</span><div class="icon-badge"><svg class="ic"><use href="#i-camera"/></svg></div>
+        <h3 data-i18n="how_step1_title">Take a photo</h3><p data-i18n="how_step1_text"></p></article>
+      <article class="card step reveal"><span class="step-num">2</span><div class="icon-badge"><svg class="ic"><use href="#i-scan"/></svg></div>
+        <h3 data-i18n="how_step2_title">Upload and analyse</h3><p data-i18n="how_step2_text"></p></article>
+      <article class="card step reveal"><span class="step-num">3</span><div class="icon-badge"><svg class="ic"><use href="#i-clipboard"/></svg></div>
+        <h3 data-i18n="how_step3_title">Get guidance</h3><p data-i18n="how_step3_text"></p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" id="diagnose">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 data-i18n="upload_title">Diagnose a leaf</h2>
+      <p data-i18n="upload_subtitle">Upload one photograph of a single crop leaf.</p>
+    </div>
+
+    <div class="diagnose-grid" id="uploadPanel">
+      <div class="card upload-card reveal">
+        <form id="uploadForm" novalidate>
+          <input type="file" id="fileInput" name="image" accept=".jpg,.jpeg,.png,.webp,.bmp,image/jpeg,image/png,image/webp,image/bmp" hidden>
+          <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-describedby="formatsHint">
+            <div class="dz-empty" id="dzEmpty">
+              <div class="dz-icon"><svg class="ic"><use href="#i-upload"/></svg></div>
+              <p class="dz-title" data-i18n="upload_drop">Drag and drop a leaf photo here</p>
+              <p class="dz-or" data-i18n="upload_or">or</p>
+              <button type="button" class="btn btn-outline" id="browseBtn" data-i18n="upload_browse">Browse files</button>
+              <p class="dz-hint" id="formatsHint" data-i18n="upload_formats">JPG, PNG, WEBP or BMP - up to 10 MB</p>
+            </div>
+            <div class="dz-preview" id="dzPreview" hidden>
+              <img id="previewImg" alt="">
+              <div class="preview-bar">
+                <span class="file-name" id="fileName"></span>
+                <div class="preview-actions">
+                  <button type="button" class="btn btn-small btn-light" id="replaceBtn"><svg class="ic"><use href="#i-refresh"/></svg><span data-i18n="btn_replace">Replace</span></button>
+                  <button type="button" class="btn btn-small btn-light" id="removeBtn"><svg class="ic"><use href="#i-x"/></svg><span data-i18n="btn_remove">Remove</span></button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="alert alert-error" id="uploadError" role="alert" hidden></div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="analyzeBtn" disabled>
+            <svg class="ic"><use href="#i-scan"/></svg><span data-i18n="btn_analyze">Analyse leaf</span>
+          </button>
+        </form>
+      </div>
+
+      <aside class="card tips-card reveal">
+        <h3 data-i18n="upload_tips_title">Tips for a reliable result</h3>
+        <ul class="tips">
+          <li><span class="icon-badge sm"><svg class="ic"><use href="#i-sun"/></svg></span><span data-i18n="upload_tip1"></span></li>
+          <li><span class="icon-badge sm"><svg class="ic"><use href="#i-focus"/></svg></span><span data-i18n="upload_tip2"></span></li>
+          <li><span class="icon-badge sm"><svg class="ic"><use href="#i-list"/></svg></span><span data-i18n="upload_tip3"></span></li>
+        </ul>
+      </aside>
+    </div>
+
+    <div class="card loading-card" id="loadingPanel" hidden aria-live="polite">
+      <div class="loader"><span></span><span></span><span></span></div>
+      <h3 data-i18n="analyzing_title">Analysing your leaf...</h3>
+      <p data-i18n="analyzing_text"></p>
+    </div>
+
+    {% include "result.html" %}
+  </div>
+</section>
+
+<section class="section" id="crops">
+  <div class="container">
+    <div class="section-head reveal">
+      <h2 data-i18n="crops_title">Supported crops and conditions</h2>
+      <p data-i18n="crops_subtitle"></p>
+    </div>
+    <div class="crop-grid">
+      {% for g in crops %}
+      <article class="card crop-card reveal">
+        <h3><svg class="ic"><use href="#i-leaf"/></svg><span data-l10n='{{ g.crop | tojson }}'>{{ g.crop.en }}</span></h3>
+        <ul>
+          {% for it in g.conditions %}
+          <li class="{{ 'is-healthy' if it.healthy else 'is-disease' }}">
+            <span class="dot {{ 'dot-ok' if it.healthy else 'dot-warn' }}"></span>
+            {% if it.healthy %}<span data-i18n="crops_healthy">Healthy leaf</span>
+            {% else %}<span data-l10n='{{ it.condition | tojson }}'>{{ it.condition.en }}</span>{% endif %}
+            {% if it.limited %}<em class="tag" data-i18n="crops_limited">limited data</em>{% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="container">
+    <div class="section-head reveal"><h2 data-i18n="benefits_title">Why Kheti Check</h2></div>
+    <div class="benefits">
+      <article class="card benefit reveal"><div class="icon-badge"><svg class="ic"><use href="#i-bolt"/></svg></div><h3 data-i18n="benefit1_title"></h3><p data-i18n="benefit1_text"></p></article>
+      <article class="card benefit reveal"><div class="icon-badge"><svg class="ic"><use href="#i-shield"/></svg></div><h3 data-i18n="benefit2_title"></h3><p data-i18n="benefit2_text"></p></article>
+      <article class="card benefit reveal"><div class="icon-badge"><svg class="ic"><use href="#i-book"/></svg></div><h3 data-i18n="benefit3_title"></h3><p data-i18n="benefit3_text"></p></article>
+      <article class="card benefit reveal"><div class="icon-badge"><svg class="ic"><use href="#i-globe"/></svg></div><h3 data-i18n="benefit4_title"></h3><p data-i18n="benefit4_text"></p></article>
+    </div>
+  </div>
+</section>
+{% endblock %}

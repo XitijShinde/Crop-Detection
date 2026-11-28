@@ -1,0 +1,21 @@
+file,label,policy_status,policy_reason,top_class,confidence,domain_similarity,correct,source,licence
+Squash_Powdery_mildew_leaf_1.jpg,Squash Powdery mildew leaf,ok,,Squash Powdery mildew leaf,0.9425,0.6348,True,https://commons.wikimedia.org/wiki/File:Powdery_mildew_9.jpg,CC BY-SA 4.0
+Squash_Powdery_mildew_leaf_2.jpg,Squash Powdery mildew leaf,ok,,Apple leaf,0.4716,0.7926,False,https://commons.wikimedia.org/wiki/File:K%C3%BCrbis-Cucurbita-Echter_Mehltau-Golovinomyces-4-JS.jpg,CC BY-SA 4.0
+grape_leaf_black_rot_1.jpg,grape leaf black rot,uncertain,low_confidence,Tomato Septoria leaf spot,0.1709,0.5074,False,https://commons.wikimedia.org/wiki/File:Guignardia_bidwellii_02.jpg,CC BY 2.0 de
+grape_leaf_black_rot_2.jpg,grape leaf black rot,uncertain,not_similar_to_supported_leaves,Bell_pepper leaf,0.2788,0.4458,False,https://commons.wikimedia.org/wiki/File:Guignardia_bidwellii_(black_rot).jpg,CC BY 3.0 us
+grape_leaf_black_rot_3.jpg,grape leaf black rot,uncertain,low_confidence,Apple leaf,0.1706,0.5052,False,https://commons.wikimedia.org/wiki/File:Guignardia_bidwellii_(black_rot)_on_grape_2.jpg,Public domain
+Tomato_Septoria_leaf_spot_1.jpg,Tomato Septoria leaf spot,ok,,Tomato Early blight leaf,0.683,0.6594,False,https://commons.wikimedia.org/wiki/File:Septoria_lycopersici_malagutii_leaf_spot_on_tomato_leaf.jpg,CC BY 3.0 us
+Tomato_Septoria_leaf_spot_2.jpg,Tomato Septoria leaf spot,ok,,Tomato Septoria leaf spot,0.9622,0.5983,True,https://commons.wikimedia.org/wiki/File:Septoria_leaf_spot_symptoms_on_tomato_leaf_(Septoria_lycopersici_on_Solanum_lycopersicum_leaf).jpg,CC BY-SA 4.0
+Apple_rust_leaf_1.jpg,Apple rust leaf,uncertain,not_similar_to_supported_leaves,grape leaf black rot,0.3712,0.4596,False,https://commons.wikimedia.org/wiki/File:2012-06-23_Gymnosporangium_juniperi-virginianae_Schweinitz_230353.jpg,CC BY-SA 3.0
+Apple_rust_leaf_2.jpg,Apple rust leaf,ok,,Apple rust leaf,0.9477,0.8245,True,https://commons.wikimedia.org/wiki/File:Cedar_apple_rust_on_crab_apple_leaf_upper_surface.JPG,Public domain
+Apple_rust_leaf_3.jpg,Apple rust leaf,ok,,Apple rust leaf,0.9629,0.6491,True,https://commons.wikimedia.org/wiki/File:Cedar_apple_rust_heavily_infected_leaf_underside.JPG,Public domain
+Tomato_leaf_late_blight_1.jpg,Tomato leaf late blight,ok,,Tomato leaf late blight,0.6578,0.6928,True,https://commons.wikimedia.org/wiki/File:Tomato_late_blight_leaf_curl_2_(5816171413).jpg,CC BY-SA 2.0
+Tomato_leaf_late_blight_2.jpg,Tomato leaf late blight,ok,,Tomato leaf late blight,0.6765,0.8001,True,https://commons.wikimedia.org/wiki/File:Tomato_late_blight_leaf_sporulating_lesions_1_(5816170621).jpg,CC0
+Tomato_leaf_late_blight_3.jpg,Tomato leaf late blight,ok,,Tomato leaf late blight,0.4668,0.8819,True,https://commons.wikimedia.org/wiki/File:Late_blight_on_tomato_leaf_(7871756748).jpg,CC BY 2.0
+Potato_leaf_late_blight_1.jpg,Potato leaf late blight,uncertain,low_confidence,Potato leaf early blight,0.3463,0.5684,False,https://commons.wikimedia.org/wiki/File:Phytophthora_infestans_on_potato_leaf_2.jpg,CC BY 3.0 us
+Potato_leaf_late_blight_2.jpg,Potato leaf late blight,ok,,Potato leaf late blight,0.5357,0.5936,True,https://commons.wikimedia.org/wiki/File:Phytophthora_infestans_on_potato_leaf.jpg,CC BY 3.0 us
+Potato_leaf_late_blight_3.jpg,Potato leaf late blight,uncertain,low_confidence,Potato leaf late blight,0.3788,0.6704,True,https://commons.wikimedia.org/wiki/File:Phytophthora_infestans_a1_(2).jpg,CC BY-SA 4.0
+Apple_Scab_Leaf_1.jpg,Apple Scab Leaf,uncertain,not_similar_to_supported_leaves,Apple leaf,0.2215,0.3655,False,https://commons.wikimedia.org/wiki/File:Apple_scab_SEM.jpg,Public domain
+Corn_rust_leaf_1.jpg,Corn rust leaf,ok,,Corn rust leaf,0.957,0.6761,True,https://commons.wikimedia.org/wiki/File:Puccinia_sorghi_Schwein._1538032.jpg,CC BY 3.0 us
+Corn_rust_leaf_2.jpg,Corn rust leaf,uncertain,not_similar_to_supported_leaves,grape leaf,0.2058,0.3568,False,https://commons.wikimedia.org/wiki/File:Puccinia_sorghi_(01).jpg,Public domain
+Corn_rust_leaf_3.jpg,Corn rust leaf,ok,,Corn Gray leaf spot,0.4791,0.5019,False,https://commons.wikimedia.org/wiki/File:Puccinia_sorghi_(15).jpg,CC BY 3.0 us

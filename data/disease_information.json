@@ -1,0 +1,618 @@
+{
+  "_meta": {
+    "description": "Kheti Check disease knowledge base. Keys are the exact PlantDoc class-folder names used by the model. Information is limited to well-established, non-chemical agronomic guidance consistent with public university extension and plant-pathology references. No pesticide/fungicide names, concentrations, doses, spray intervals or fertiliser quantities are given on purpose: users are directed to their local Krishi Vigyan Kendra (KVK) or agricultural extension officer for products and doses approved in their area.",
+    "general_references": [
+      "American Phytopathological Society (APS) - Plant Disease Lessons / Compendium series",
+      "University of Minnesota Extension - Yard and Garden / Crop disease pages",
+      "Cornell University - Vegetable MD Online and Cornell Fruit Resources",
+      "Penn State Extension - Vegetable and fruit disease fact sheets",
+      "University of California IPM (UC IPM) Pest Management Guidelines",
+      "Crop Protection Network (US land-grant universities) - Corn disease encyclopedia",
+      "ICAR - Indian Council of Agricultural Research crop advisories"
+    ],
+    "version": "1.0"
+  },
+  "healthy_template": {
+    "description": {
+      "en": "No signs of the diseases supported by Kheti Check were detected on this leaf. Keep monitoring the crop regularly, because early symptoms can be very small.",
+      "hi": "इस पत्ती पर Kheti Check द्वारा समर्थित किसी भी रोग के लक्षण नहीं मिले। फसल की नियमित निगरानी जारी रखें, क्योंकि शुरुआती लक्षण बहुत छोटे हो सकते हैं।",
+      "mr": "या पानावर Kheti Check द्वारे समर्थित कोणत्याही रोगाची लक्षणे आढळली नाहीत. पिकाची नियमित पाहणी सुरू ठेवा, कारण सुरुवातीची लक्षणे खूप लहान असू शकतात."
+    },
+    "prevention": {
+      "en": [
+        "Inspect leaves (both surfaces) at least once a week.",
+        "Use clean, disease-free seed or planting material.",
+        "Avoid overhead watering late in the day so leaves can dry quickly.",
+        "Keep good spacing and remove weeds to improve air circulation.",
+        "Remove and destroy diseased plant debris after harvest."
+      ],
+      "hi": [
+        "सप्ताह में कम से कम एक बार पत्तियों (दोनों सतहों) की जाँच करें।",
+        "साफ, रोग-मुक्त बीज या रोपण सामग्री का उपयोग करें।",
+        "शाम के समय ऊपर से पानी देने से बचें ताकि पत्तियाँ जल्दी सूख सकें।",
+        "पौधों के बीच उचित दूरी रखें और खरपतवार हटाएँ ताकि हवा का संचार अच्छा रहे।",
+        "कटाई के बाद रोगग्रस्त पौधों के अवशेष हटाकर नष्ट करें।"
+      ],
+      "mr": [
+        "आठवड्यातून किमान एकदा पानांची (दोन्ही बाजूंची) तपासणी करा.",
+        "स्वच्छ, रोगमुक्त बियाणे किंवा लागवड साहित्य वापरा.",
+        "संध्याकाळी वरून पाणी देणे टाळा, जेणेकरून पाने लवकर कोरडी होतील.",
+        "रोपांमध्ये योग्य अंतर ठेवा आणि तण काढा, जेणेकरून हवा खेळती राहील.",
+        "काढणीनंतर रोगग्रस्त पिकाचे अवशेष काढून नष्ट करा."
+      ]
+    }
+  },
+  "classes": {
+    "Apple leaf": {"healthy": true, "crop": {"en": "Apple", "hi": "सेब", "mr": "सफरचंद"}, "condition": {"en": "Healthy", "hi": "स्वस्थ", "mr": "निरोगी"}},
+    "Bell_pepper leaf": {"healthy": true, "crop": {"en": "Bell pepper", "hi": "शिमला मिर्च", "mr": "ढोबळी मिरची"}, "condition": {"en": "Healthy", "hi": "स्वस्थ", "mr": "निरोगी"}},
+    "Blueberry leaf": {"healthy": true, "crop": {"en": "Blueberry", "hi": "ब्लूबेरी", "mr": "ब्लूबेरी"}, "condition": {"en": "Healthy", "hi": "स्वस्थ", "mr": "निरोगी"}},
+    "Cherry leaf": {"healthy": true, "crop": {"en": "Cherry", "hi": "चेरी", "mr": "चेरी"}, "condition": {"en": "Healthy", "hi": "स्वस्थ", "mr": "निरोगी"}},
+    "Peach leaf": {"healthy": true, "crop": {"en": "Peach", "hi": "आड़ू", "mr": "पीच"}, "condition": {"en": "Healthy", "hi": "स्वस्थ", "mr": "निरोगी"}},
+    "Raspberry leaf": {"healthy": true, "crop": {"en": "Raspberry", "hi": "रास्पबेरी", "mr": "रास्पबेरी"}, "condition": {"en": "Healthy", "hi": "स्वस्थ", "mr": "निरोगी"}},
+    "Soyabean leaf": {"healthy": true, "crop": {"en": "Soybean", "hi": "सोयाबीन", "mr": "सोयाबीन"}, "condition": {"en": "Healthy", "hi": "स्वस्थ", "mr": "निरोगी"}},
+    "Strawberry leaf": {"healthy": true, "crop": {"en": "Strawberry", "hi": "स्ट्रॉबेरी", "mr": "स्ट्रॉबेरी"}, "condition": {"en": "Healthy", "hi": "स्वस्थ", "mr": "निरोगी"}},
+    "Tomato leaf": {"healthy": true, "crop": {"en": "Tomato", "hi": "टमाटर", "mr": "टोमॅटो"}, "condition": {"en": "Healthy", "hi": "स्वस्थ", "mr": "निरोगी"}},
+    "grape leaf": {"healthy": true, "crop": {"en": "Grape", "hi": "अंगूर", "mr": "द्राक्ष"}, "condition": {"en": "Healthy", "hi": "स्वस्थ", "mr": "निरोगी"}},
+
+    "Apple Scab Leaf": {
+      "healthy": false,
+      "crop": {"en": "Apple", "hi": "सेब", "mr": "सफरचंद"},
+      "condition": {"en": "Scab", "hi": "स्कैब (पपड़ी रोग)", "mr": "स्कॅब (खपली रोग)"},
+      "pathogen": "Venturia inaequalis (fungus)",
+      "description": {
+        "en": "Apple scab is a fungal disease of apple leaves and fruit. It is most severe in cool, wet spring weather.",
+        "hi": "सेब का स्कैब पत्तियों और फलों का एक फफूंद जनित रोग है। यह ठंडे और गीले बसंत मौसम में सबसे अधिक गंभीर होता है।",
+        "mr": "सफरचंदाचा स्कॅब हा पाने आणि फळांवरील बुरशीजन्य रोग आहे. थंड आणि ओलसर वसंत ऋतूत तो सर्वाधिक तीव्र असतो."
+      },
+      "symptoms": {
+        "en": ["Olive-green to brown, velvety spots on leaves that later turn dark.", "Infected leaves may curl, turn yellow and drop early.", "Dark, rough, scabby spots on fruit; badly affected fruit may crack."],
+        "hi": ["पत्तियों पर जैतूनी-हरे से भूरे, मखमली धब्बे जो बाद में गहरे हो जाते हैं।", "संक्रमित पत्तियाँ मुड़ सकती हैं, पीली होकर समय से पहले गिर सकती हैं।", "फलों पर गहरे, खुरदरे, पपड़ीदार धब्बे; अधिक प्रभावित फल फट सकते हैं।"],
+        "mr": ["पानांवर ऑलिव्ह-हिरवे ते तपकिरी, मखमली ठिपके जे नंतर गडद होतात.", "बाधित पाने वळू शकतात, पिवळी पडून लवकर गळू शकतात.", "फळांवर गडद, खडबडीत, खपलीसारखे ठिपके; जास्त बाधित फळे तडकू शकतात."]
+      },
+      "causes": {
+        "en": ["The fungus survives the winter in fallen infected leaves.", "Spores are spread by rain splash and wind during wet periods in spring."],
+        "hi": ["फफूंद गिरी हुई संक्रमित पत्तियों में सर्दी भर जीवित रहती है।", "बसंत में गीले मौसम के दौरान बीजाणु बारिश की छींटों और हवा से फैलते हैं।"],
+        "mr": ["बुरशी गळून पडलेल्या बाधित पानांमध्ये हिवाळाभर जिवंत राहते.", "वसंत ऋतूतील ओलसर काळात बीजाणू पावसाच्या शिंतोड्यांनी व वाऱ्याने पसरतात."]
+      },
+      "prevention": {
+        "en": ["Plant scab-resistant apple varieties where available.", "Rake up and destroy or compost fallen leaves in autumn.", "Prune trees to open the canopy so leaves dry faster."],
+        "hi": ["जहाँ उपलब्ध हों, स्कैब-प्रतिरोधी सेब की किस्में लगाएँ।", "पतझड़ में गिरी पत्तियों को इकट्ठा करके नष्ट करें या कम्पोस्ट बनाएँ।", "पेड़ों की छँटाई करें ताकि छतरी खुली रहे और पत्तियाँ जल्दी सूखें।"],
+        "mr": ["उपलब्ध असल्यास स्कॅब-प्रतिकारक सफरचंद जाती लावा.", "शरद ऋतूत गळलेली पाने गोळा करून नष्ट करा किंवा कंपोस्ट करा.", "झाडांची छाटणी करून छत मोकळे ठेवा, म्हणजे पाने लवकर सुकतील."]
+      },
+      "management": {
+        "en": ["Remove heavily infected leaves and fruit from the orchard.", "Avoid overhead irrigation that keeps leaves wet.", "In orchards with a history of scab, protective sprays during wet spring weather are often required - get a spray schedule from an expert."],
+        "hi": ["अधिक संक्रमित पत्तियों और फलों को बाग से हटाएँ।", "ऊपर से सिंचाई से बचें जिससे पत्तियाँ गीली रहती हैं।", "जिन बागों में पहले स्कैब रहा हो, वहाँ गीले बसंत मौसम में सुरक्षात्मक छिड़काव अक्सर ज़रूरी होता है - छिड़काव कार्यक्रम किसी विशेषज्ञ से लें।"],
+        "mr": ["जास्त बाधित पाने आणि फळे बागेतून काढून टाका.", "पाने ओली ठेवणारे वरून पाणी देणे टाळा.", "ज्या बागांमध्ये पूर्वी स्कॅब आला आहे, तेथे ओलसर वसंत ऋतूत संरक्षक फवारणी अनेकदा आवश्यक असते - फवारणी वेळापत्रक तज्ज्ञांकडून घ्या."]
+      },
+      "references": ["University of Minnesota Extension - Apple scab", "Cornell Fruit Resources - Apple scab", "APS - Apple scab"]
+    },
+
+    "Apple rust leaf": {
+      "healthy": false,
+      "crop": {"en": "Apple", "hi": "सेब", "mr": "सफरचंद"},
+      "condition": {"en": "Rust", "hi": "रतुआ (गेरुआ)", "mr": "तांबेरा"},
+      "pathogen": "Gymnosporangium spp., most commonly cedar-apple rust (G. juniperi-virginianae) (fungus)",
+      "description": {
+        "en": "Apple rust (usually cedar-apple rust) is a fungal disease that needs two hosts: apple and juniper (cedar) trees. It forms bright orange spots on apple leaves.",
+        "hi": "सेब का रतुआ (आमतौर पर सीडर-एप्पल रस्ट) एक फफूंद रोग है जिसे दो मेज़बानों की ज़रूरत होती है: सेब और जुनिपर (सीडर) के पेड़। यह सेब की पत्तियों पर चमकीले नारंगी धब्बे बनाता है।",
+        "mr": "सफरचंदाचा तांबेरा (सहसा सीडर-ॲपल रस्ट) हा बुरशीजन्य रोग आहे ज्याला दोन यजमान लागतात: सफरचंद आणि ज्युनिपर (सीडर) झाडे. तो सफरचंदाच्या पानांवर चमकदार नारिंगी ठिपके तयार करतो."
+      },
+      "symptoms": {
+        "en": ["Small yellow spots on the upper leaf surface that enlarge and turn bright orange.", "Tiny black dots appear in the centre of the orange spots.", "Small tube- or cup-like structures may form on the underside of the spots."],
+        "hi": ["पत्ती की ऊपरी सतह पर छोटे पीले धब्बे जो बड़े होकर चमकीले नारंगी हो जाते हैं।", "नारंगी धब्बों के बीच में छोटे काले बिंदु दिखाई देते हैं।", "धब्बों के निचले हिस्से पर छोटी नली या प्याले जैसी संरचनाएँ बन सकती हैं।"],
+        "mr": ["पानाच्या वरच्या बाजूला लहान पिवळे ठिपके जे मोठे होऊन चमकदार नारिंगी होतात.", "नारिंगी ठिपक्यांच्या मध्यभागी लहान काळे बिंदू दिसतात.", "ठिपक्यांच्या खालच्या बाजूला लहान नळीसारख्या किंवा कपासारख्या रचना तयार होऊ शकतात."]
+      },
+      "causes": {
+        "en": ["Spores are produced on galls on nearby juniper (red cedar) trees in wet spring weather.", "Wind carries the spores to apple leaves; wet leaves allow infection."],
+        "hi": ["गीले बसंत मौसम में पास के जुनिपर (रेड सीडर) पेड़ों की गाँठों पर बीजाणु बनते हैं।", "हवा बीजाणुओं को सेब की पत्तियों तक ले जाती है; गीली पत्तियों पर संक्रमण होता है।"],
+        "mr": ["ओलसर वसंत ऋतूत जवळच्या ज्युनिपर (रेड सीडर) झाडांवरील गाठींवर बीजाणू तयार होतात.", "वारा बीजाणू सफरचंदाच्या पानांपर्यंत नेतो; ओल्या पानांवर संसर्ग होतो."]
+      },
+      "prevention": {
+        "en": ["Plant rust-resistant apple varieties where available.", "Where practical, remove galls from nearby juniper trees, or avoid planting junipers close to apple trees."],
+        "hi": ["जहाँ उपलब्ध हों, रतुआ-प्रतिरोधी सेब की किस्में लगाएँ।", "जहाँ संभव हो, पास के जुनिपर पेड़ों से गाँठें हटाएँ या सेब के पास जुनिपर न लगाएँ।"],
+        "mr": ["उपलब्ध असल्यास तांबेरा-प्रतिकारक सफरचंद जाती लावा.", "शक्य असल्यास जवळच्या ज्युनिपर झाडांवरील गाठी काढा किंवा सफरचंदाजवळ ज्युनिपर लावू नका."]
+      },
+      "management": {
+        "en": ["Light infections usually do not need treatment; monitor the trees.", "In orchards with repeated severe infections, protective sprays in spring may be needed - consult an expert for a suitable programme."],
+        "hi": ["हल्के संक्रमण में आमतौर पर उपचार की ज़रूरत नहीं होती; पेड़ों की निगरानी करें।", "जिन बागों में बार-बार गंभीर संक्रमण होता है, वहाँ बसंत में सुरक्षात्मक छिड़काव की ज़रूरत हो सकती है - उचित कार्यक्रम के लिए विशेषज्ञ से सलाह लें।"],
+        "mr": ["हलक्या संसर्गात सहसा उपचाराची गरज नसते; झाडांवर लक्ष ठेवा.", "ज्या बागांमध्ये वारंवार तीव्र संसर्ग होतो, तेथे वसंत ऋतूत संरक्षक फवारणी आवश्यक असू शकते - योग्य कार्यक्रमासाठी तज्ज्ञांचा सल्ला घ्या."]
+      },
+      "references": ["University of Minnesota Extension - Cedar-apple rust", "Cornell Fruit Resources - Rust diseases of apple"]
+    },
+
+    "Bell_pepper leaf spot": {
+      "healthy": false,
+      "crop": {"en": "Bell pepper", "hi": "शिमला मिर्च", "mr": "ढोबळी मिरची"},
+      "condition": {"en": "Leaf spot", "hi": "पत्ती धब्बा रोग", "mr": "पानांवरील ठिपके रोग"},
+      "pathogen": "Most often bacterial leaf spot, Xanthomonas spp. (bacteria)",
+      "description": {
+        "en": "Leaf spots on bell pepper are most often caused by bacterial leaf spot, a seed-borne disease that spreads quickly in warm, wet weather.",
+        "hi": "शिमला मिर्च की पत्तियों पर धब्बे अक्सर जीवाणु पत्ती धब्बा रोग के कारण होते हैं, जो बीज से फैलने वाला रोग है और गर्म, गीले मौसम में तेज़ी से फैलता है।",
+        "mr": "ढोबळी मिरचीच्या पानांवरील ठिपके बहुतेक वेळा जिवाणूजन्य पानांवरील ठिपके रोगामुळे होतात. हा बियाण्यांद्वारे पसरणारा रोग उष्ण, ओलसर हवामानात वेगाने पसरतो."
+      },
+      "symptoms": {
+        "en": ["Small, water-soaked spots on leaves that turn brown, sometimes with a yellow halo.", "Spotted leaves turn yellow and drop, exposing fruit to sunscald.", "Raised, rough, scab-like spots may appear on fruit."],
+        "hi": ["पत्तियों पर छोटे, पानी से भीगे जैसे धब्बे जो भूरे हो जाते हैं, कभी-कभी पीले घेरे के साथ।", "धब्बेदार पत्तियाँ पीली होकर गिर जाती हैं, जिससे फल धूप से झुलस सकते हैं।", "फलों पर उभरे हुए, खुरदरे, पपड़ी जैसे धब्बे दिख सकते हैं।"],
+        "mr": ["पानांवर लहान, पाण्याने भिजल्यासारखे ठिपके जे तपकिरी होतात, कधी कधी पिवळ्या कड्यासह.", "ठिपके असलेली पाने पिवळी पडून गळतात, त्यामुळे फळांना उन्हाचा चटका बसू शकतो.", "फळांवर उंचावलेले, खडबडीत, खपलीसारखे ठिपके दिसू शकतात."]
+      },
+      "causes": {
+        "en": ["The bacteria are carried on infected seed, transplants and crop debris.", "Splashing rain or irrigation water and handling wet plants spread the disease."],
+        "hi": ["जीवाणु संक्रमित बीज, पौध और फसल अवशेषों के साथ आते हैं।", "बारिश या सिंचाई के पानी की छींटें और गीले पौधों को छूने से रोग फैलता है।"],
+        "mr": ["जिवाणू बाधित बियाणे, रोपे आणि पिकाच्या अवशेषांसोबत येतात.", "पाऊस किंवा सिंचनाच्या पाण्याचे शिंतोडे आणि ओल्या रोपांना हाताळल्याने रोग पसरतो."]
+      },
+      "prevention": {
+        "en": ["Use certified disease-free seed and healthy transplants.", "Rotate away from pepper and tomato for at least 2-3 years.", "Use drip irrigation or water at the base of plants instead of overhead watering."],
+        "hi": ["प्रमाणित रोग-मुक्त बीज और स्वस्थ पौध का उपयोग करें।", "कम से कम 2-3 वर्षों तक उसी खेत में मिर्च और टमाटर न लगाएँ (फसल चक्र अपनाएँ)।", "ऊपर से पानी देने के बजाय ड्रिप सिंचाई करें या पौधों की जड़ में पानी दें।"],
+        "mr": ["प्रमाणित रोगमुक्त बियाणे आणि निरोगी रोपे वापरा.", "किमान 2-3 वर्षे त्याच शेतात मिरची आणि टोमॅटो लावू नका (पिकांची फेरपालट करा).", "वरून पाणी देण्याऐवजी ठिबक सिंचन करा किंवा रोपांच्या मुळाशी पाणी द्या."]
+      },
+      "management": {
+        "en": ["Do not work among plants when the leaves are wet.", "Remove badly infected plants and destroy crop debris after harvest.", "Chemical sprays only slow bacterial diseases and cannot cure infected leaves - ask an expert before using any product."],
+        "hi": ["पत्तियाँ गीली होने पर पौधों के बीच काम न करें।", "अधिक संक्रमित पौधों को हटाएँ और कटाई के बाद फसल अवशेष नष्ट करें।", "रासायनिक छिड़काव जीवाणु रोगों को केवल धीमा करते हैं और संक्रमित पत्तियों को ठीक नहीं कर सकते - किसी भी उत्पाद के उपयोग से पहले विशेषज्ञ से पूछें।"],
+        "mr": ["पाने ओली असताना रोपांमध्ये काम करू नका.", "जास्त बाधित रोपे काढून टाका आणि काढणीनंतर पिकाचे अवशेष नष्ट करा.", "रासायनिक फवारणी जिवाणूजन्य रोग फक्त मंद करते, बाधित पाने बरी करू शकत नाही - कोणतेही उत्पादन वापरण्यापूर्वी तज्ज्ञांना विचारा."]
+      },
+      "references": ["Penn State Extension - Bacterial spot of pepper and tomato", "UC IPM - Pepper bacterial spot"]
+    },
+
+    "Corn Gray leaf spot": {
+      "healthy": false,
+      "crop": {"en": "Corn (maize)", "hi": "मक्का", "mr": "मका"},
+      "condition": {"en": "Gray leaf spot", "hi": "धूसर पत्ती धब्बा (ग्रे लीफ स्पॉट)", "mr": "करडे पानांवरील ठिपके (ग्रे लीफ स्पॉट)"},
+      "pathogen": "Cercospora zeae-maydis (fungus)",
+      "description": {
+        "en": "Gray leaf spot is a fungal disease of maize that is favoured by warm, humid weather and long periods of leaf wetness. Severe infection reduces yield.",
+        "hi": "ग्रे लीफ स्पॉट मक्का का एक फफूंद रोग है जो गर्म, नम मौसम और पत्तियों के लंबे समय तक गीला रहने पर बढ़ता है। गंभीर संक्रमण से उपज घटती है।",
+        "mr": "ग्रे लीफ स्पॉट हा मक्याचा बुरशीजन्य रोग आहे जो उष्ण, दमट हवामानात आणि पाने दीर्घकाळ ओली राहिल्यास वाढतो. तीव्र संसर्गामुळे उत्पादन घटते."
+      },
+      "symptoms": {
+        "en": ["Long, narrow, rectangular tan to grey spots that run parallel to the leaf veins.", "Spots often start on lower leaves and move upward.", "Spots can join together and kill large areas of the leaf."],
+        "hi": ["लंबे, संकरे, आयताकार भूरे से धूसर धब्बे जो पत्ती की नसों के समानांतर होते हैं।", "धब्बे अक्सर निचली पत्तियों पर शुरू होकर ऊपर बढ़ते हैं।", "धब्बे आपस में मिलकर पत्ती के बड़े हिस्से को सुखा सकते हैं।"],
+        "mr": ["लांब, अरुंद, आयताकृती फिकट तपकिरी ते करडे ठिपके जे पानाच्या शिरांना समांतर असतात.", "ठिपके सहसा खालच्या पानांवर सुरू होऊन वर पसरतात.", "ठिपके एकत्र येऊन पानाचा मोठा भाग वाळवू शकतात."]
+      },
+      "causes": {
+        "en": ["The fungus survives in maize crop residue left on the soil surface.", "Warm temperatures, high humidity, fog or heavy dew favour infection."],
+        "hi": ["फफूंद मिट्टी की सतह पर छोड़े गए मक्का के फसल अवशेषों में जीवित रहती है।", "गर्म तापमान, अधिक नमी, कोहरा या भारी ओस संक्रमण को बढ़ाते हैं।"],
+        "mr": ["बुरशी जमिनीवर राहिलेल्या मक्याच्या अवशेषांमध्ये जिवंत राहते.", "उष्ण तापमान, जास्त आर्द्रता, धुके किंवा जास्त दव संसर्ग वाढवतात."]
+      },
+      "prevention": {
+        "en": ["Grow hybrids with good resistance to gray leaf spot.", "Rotate maize with other crops.", "Manage crop residue, for example by incorporating it into the soil where suitable."],
+        "hi": ["ग्रे लीफ स्पॉट के प्रति अच्छी प्रतिरोधक क्षमता वाले संकर (हाइब्रिड) उगाएँ।", "मक्का के साथ अन्य फसलों का फसल चक्र अपनाएँ।", "फसल अवशेषों का प्रबंधन करें, जैसे उपयुक्त होने पर उन्हें मिट्टी में मिलाना।"],
+        "mr": ["ग्रे लीफ स्पॉटला चांगली प्रतिकारशक्ती असलेले संकरित वाण घ्या.", "मक्यानंतर इतर पिकांची फेरपालट करा.", "पिकाच्या अवशेषांचे व्यवस्थापन करा, उदा. योग्य असल्यास ते जमिनीत मिसळा."]
+      },
+      "management": {
+        "en": ["Scout fields regularly, especially during humid weather before and after tasseling.", "If the disease reaches the upper leaves early in the season, ask your local agricultural expert whether a fungicide is economically justified."],
+        "hi": ["विशेषकर नम मौसम में, नर मंजरी (टैसलिंग) से पहले और बाद में खेत की नियमित जाँच करें।", "यदि मौसम की शुरुआत में ही रोग ऊपरी पत्तियों तक पहुँच जाए, तो अपने स्थानीय कृषि विशेषज्ञ से पूछें कि फफूंदनाशक का उपयोग आर्थिक रूप से उचित है या नहीं।"],
+        "mr": ["विशेषतः दमट हवामानात, तुरा येण्यापूर्वी आणि नंतर शेताची नियमित पाहणी करा.", "हंगामाच्या सुरुवातीलाच रोग वरच्या पानांपर्यंत पोहोचल्यास, बुरशीनाशक वापरणे आर्थिकदृष्ट्या योग्य आहे का हे स्थानिक कृषी तज्ज्ञांना विचारा."]
+      },
+      "references": ["Crop Protection Network - Gray leaf spot of corn", "University of Minnesota Extension - Gray leaf spot"]
+    },
+
+    "Corn leaf blight": {
+      "healthy": false,
+      "crop": {"en": "Corn (maize)", "hi": "मक्का", "mr": "मका"},
+      "condition": {"en": "Leaf blight", "hi": "पत्ती झुलसा", "mr": "पानांवरील करपा"},
+      "pathogen": "Most often northern corn leaf blight, Exserohilum turcicum (fungus)",
+      "description": {
+        "en": "Leaf blight of maize (most commonly northern corn leaf blight, also called turcicum leaf blight) is a fungal disease favoured by moderate temperatures and humid weather.",
+        "hi": "मक्का का पत्ती झुलसा (आमतौर पर नॉर्दर्न कॉर्न लीफ ब्लाइट, जिसे टर्सिकम पत्ती झुलसा भी कहते हैं) एक फफूंद रोग है जो मध्यम तापमान और नम मौसम में बढ़ता है।",
+        "mr": "मक्याचा पानांवरील करपा (सहसा नॉर्दर्न कॉर्न लीफ ब्लाइट, ज्याला टर्सिकम करपा असेही म्हणतात) हा बुरशीजन्य रोग मध्यम तापमान आणि दमट हवामानात वाढतो."
+      },
+      "symptoms": {
+        "en": ["Long, cigar-shaped, grey-green to tan lesions on the leaves.", "Lesions usually appear first on the lower leaves.", "In severe cases large parts of the leaves dry up and the plant looks scorched."],
+        "hi": ["पत्तियों पर लंबे, सिगार के आकार के, धूसर-हरे से हल्के भूरे घाव।", "घाव आमतौर पर पहले निचली पत्तियों पर दिखते हैं।", "गंभीर स्थिति में पत्तियों के बड़े हिस्से सूख जाते हैं और पौधा झुलसा हुआ दिखता है।"],
+        "mr": ["पानांवर लांब, सिगारच्या आकाराचे, करडे-हिरवे ते फिकट तपकिरी चट्टे.", "चट्टे सहसा आधी खालच्या पानांवर दिसतात.", "तीव्र स्थितीत पानांचा मोठा भाग वाळतो आणि रोप करपल्यासारखे दिसते."]
+      },
+      "causes": {
+        "en": ["The fungus survives in infected maize residue.", "Spores spread by wind and rain; heavy dew and humid weather favour infection."],
+        "hi": ["फफूंद संक्रमित मक्का अवशेषों में जीवित रहती है।", "बीजाणु हवा और बारिश से फैलते हैं; भारी ओस और नम मौसम संक्रमण को बढ़ाते हैं।"],
+        "mr": ["बुरशी बाधित मक्याच्या अवशेषांमध्ये जिवंत राहते.", "बीजाणू वारा व पावसाने पसरतात; जास्त दव आणि दमट हवामान संसर्ग वाढवतात."]
+      },
+      "prevention": {
+        "en": ["Grow resistant hybrids or varieties recommended for your region.", "Rotate maize with non-host crops.", "Manage infected crop residue after harvest."],
+        "hi": ["अपने क्षेत्र के लिए अनुशंसित प्रतिरोधी संकर या किस्में उगाएँ।", "मक्का के साथ गैर-मेज़बान फसलों का फसल चक्र अपनाएँ।", "कटाई के बाद संक्रमित फसल अवशेषों का प्रबंधन करें।"],
+        "mr": ["आपल्या भागासाठी शिफारस केलेले प्रतिकारक संकरित वाण किंवा जाती घ्या.", "मक्यानंतर रोग न येणाऱ्या पिकांची फेरपालट करा.", "काढणीनंतर बाधित अवशेषांचे व्यवस्थापन करा."]
+      },
+      "management": {
+        "en": ["Scout fields regularly from the knee-high stage onward.", "If lesions spread to upper leaves before grain filling, consult your local KVK about whether a fungicide is needed."],
+        "hi": ["घुटने की ऊँचाई की अवस्था से खेत की नियमित जाँच करें।", "यदि दाना भरने से पहले घाव ऊपरी पत्तियों तक फैल जाएँ, तो फफूंदनाशक की ज़रूरत के बारे में अपने स्थानीय KVK से सलाह लें।"],
+        "mr": ["गुडघाभर उंचीच्या अवस्थेपासून शेताची नियमित पाहणी करा.", "दाणे भरण्यापूर्वी चट्टे वरच्या पानांपर्यंत पसरल्यास, बुरशीनाशकाची गरज आहे का याबद्दल स्थानिक KVK चा सल्ला घ्या."]
+      },
+      "references": ["Crop Protection Network - Northern corn leaf blight", "ICAR-Indian Institute of Maize Research - Turcicum leaf blight"]
+    },
+
+    "Corn rust leaf": {
+      "healthy": false,
+      "crop": {"en": "Corn (maize)", "hi": "मक्का", "mr": "मका"},
+      "condition": {"en": "Rust", "hi": "रतुआ (गेरुआ)", "mr": "तांबेरा"},
+      "pathogen": "Most often common rust, Puccinia sorghi (fungus)",
+      "description": {
+        "en": "Rust of maize (most commonly common rust) is a fungal disease whose spores are carried long distances by wind. It produces powdery reddish-brown pustules on leaves.",
+        "hi": "मक्का का रतुआ (आमतौर पर कॉमन रस्ट) एक फफूंद रोग है जिसके बीजाणु हवा द्वारा लंबी दूरी तक ले जाए जाते हैं। यह पत्तियों पर चूर्णी लाल-भूरे फफोले बनाता है।",
+        "mr": "मक्याचा तांबेरा (सहसा कॉमन रस्ट) हा बुरशीजन्य रोग आहे ज्याचे बीजाणू वाऱ्याने लांबवर वाहून नेले जातात. तो पानांवर भुकटीसारखे लालसर-तपकिरी फोड तयार करतो."
+      },
+      "symptoms": {
+        "en": ["Small, oval to elongated, cinnamon-brown powdery pustules on both leaf surfaces.", "Pustules release rust-coloured powder (spores) when rubbed.", "Heavily infected leaves turn yellow and dry out."],
+        "hi": ["पत्ती की दोनों सतहों पर छोटे, अंडाकार से लंबे, दालचीनी-भूरे चूर्णी फफोले।", "रगड़ने पर फफोलों से जंग के रंग का पाउडर (बीजाणु) निकलता है।", "अधिक संक्रमित पत्तियाँ पीली होकर सूख जाती हैं।"],
+        "mr": ["पानाच्या दोन्ही बाजूंवर लहान, अंडाकृती ते लांबट, दालचिनी-तपकिरी भुकटीसारखे फोड.", "घासल्यावर फोडांमधून गंजाच्या रंगाची भुकटी (बीजाणू) निघते.", "जास्त बाधित पाने पिवळी पडून वाळतात."]
+      },
+      "causes": {
+        "en": ["Wind-blown spores from infected fields.", "Cool to moderate temperatures with high humidity or dew favour infection."],
+        "hi": ["संक्रमित खेतों से हवा द्वारा आए बीजाणु।", "ठंडा से मध्यम तापमान और अधिक नमी या ओस संक्रमण को बढ़ाते हैं।"],
+        "mr": ["बाधित शेतांमधून वाऱ्याने आलेले बीजाणू.", "थंड ते मध्यम तापमान आणि जास्त आर्द्रता किंवा दव संसर्ग वाढवतात."]
+      },
+      "prevention": {
+        "en": ["Grow rust-resistant hybrids or varieties.", "Sow at the time recommended for your area so the crop avoids the most favourable rust weather."],
+        "hi": ["रतुआ-प्रतिरोधी संकर या किस्में उगाएँ।", "अपने क्षेत्र के लिए अनुशंसित समय पर बुवाई करें ताकि फसल रतुआ के सबसे अनुकूल मौसम से बच सके।"],
+        "mr": ["तांबेरा-प्रतिकारक संकरित वाण किंवा जाती घ्या.", "आपल्या भागासाठी शिफारस केलेल्या वेळी पेरणी करा, म्हणजे पीक तांबेऱ्याला सर्वाधिक अनुकूल हवामान टाळू शकेल."]
+      },
+      "management": {
+        "en": ["Monitor the crop; light infections on field maize often do not need treatment.", "On susceptible varieties with early, heavy infection, ask your local agricultural expert whether control is needed."],
+        "hi": ["फसल की निगरानी करें; मक्का में हल्के संक्रमण में अक्सर उपचार की ज़रूरत नहीं होती।", "संवेदनशील किस्मों पर शुरुआती और भारी संक्रमण होने पर स्थानीय कृषि विशेषज्ञ से पूछें कि नियंत्रण आवश्यक है या नहीं।"],
+        "mr": ["पिकावर लक्ष ठेवा; मक्यातील हलक्या संसर्गात अनेकदा उपचाराची गरज नसते.", "संवेदनशील जातींवर लवकर आणि जास्त संसर्ग झाल्यास, नियंत्रण आवश्यक आहे का हे स्थानिक कृषी तज्ज्ञांना विचारा."]
+      },
+      "references": ["Crop Protection Network - Common rust of corn", "University of Minnesota Extension - Common rust"]
+    },
+
+    "Potato leaf early blight": {
+      "healthy": false,
+      "crop": {"en": "Potato", "hi": "आलू", "mr": "बटाटा"},
+      "condition": {"en": "Early blight", "hi": "अगेती झुलसा", "mr": "लवकर येणारा करपा"},
+      "pathogen": "Alternaria solani (fungus)",
+      "description": {
+        "en": "Early blight is a common fungal disease of potato that usually starts on older, lower leaves and is favoured by warm weather with alternating wet and dry periods.",
+        "hi": "अगेती झुलसा आलू का एक आम फफूंद रोग है जो आमतौर पर पुरानी, निचली पत्तियों पर शुरू होता है और गर्म मौसम में बारी-बारी से गीले व सूखे समय में बढ़ता है।",
+        "mr": "लवकर येणारा करपा हा बटाट्याचा सामान्य बुरशीजन्य रोग आहे. तो सहसा जुन्या, खालच्या पानांवर सुरू होतो आणि उष्ण हवामानात आलटून पालटून ओलसर व कोरड्या काळात वाढतो."
+      },
+      "symptoms": {
+        "en": ["Dark brown spots with concentric rings, like a target, on older leaves.", "Spots are often surrounded by a yellow zone.", "Affected leaves turn yellow, dry and fall."],
+        "hi": ["पुरानी पत्तियों पर निशाने (टारगेट) जैसे गोल छल्लों वाले गहरे भूरे धब्बे।", "धब्बों के चारों ओर अक्सर पीला क्षेत्र होता है।", "प्रभावित पत्तियाँ पीली होकर सूखती और गिरती हैं।"],
+        "mr": ["जुन्या पानांवर निशाण्यासारख्या (टार्गेट) गोल वलयांचे गडद तपकिरी ठिपके.", "ठिपक्यांभोवती सहसा पिवळा भाग असतो.", "बाधित पाने पिवळी पडून वाळतात आणि गळतात."]
+      },
+      "causes": {
+        "en": ["The fungus survives in infected plant debris and soil.", "Plants that are stressed or low in nutrients are more susceptible."],
+        "hi": ["फफूंद संक्रमित पौधों के अवशेषों और मिट्टी में जीवित रहती है।", "तनावग्रस्त या पोषक तत्वों की कमी वाले पौधे अधिक संवेदनशील होते हैं।"],
+        "mr": ["बुरशी बाधित पिकाच्या अवशेषांमध्ये आणि मातीत जिवंत राहते.", "ताणाखाली असलेली किंवा पोषणाची कमतरता असलेली रोपे जास्त संवेदनशील असतात."]
+      },
+      "prevention": {
+        "en": ["Rotate potato with non-solanaceous crops (not tomato, brinjal or chilli) for 2-3 years.", "Use healthy, certified seed tubers.", "Keep plants well nourished and irrigated according to local recommendations to avoid stress."],
+        "hi": ["2-3 वर्षों तक आलू के साथ गैर-सोलेनेसी फसलों (टमाटर, बैंगन या मिर्च नहीं) का फसल चक्र अपनाएँ।", "स्वस्थ, प्रमाणित बीज आलू का उपयोग करें।", "तनाव से बचाने के लिए स्थानीय सिफारिशों के अनुसार पौधों को उचित पोषण और सिंचाई दें।"],
+        "mr": ["2-3 वर्षे बटाट्यानंतर सोलॅनेसी कुळात नसलेली पिके (टोमॅटो, वांगी किंवा मिरची नव्हे) घ्या.", "निरोगी, प्रमाणित बेणे वापरा.", "ताण टाळण्यासाठी स्थानिक शिफारशींनुसार रोपांना योग्य पोषण आणि पाणी द्या."]
+      },
+      "management": {
+        "en": ["Remove and destroy badly infected leaves and crop debris after harvest.", "Avoid overhead irrigation late in the day.", "If the disease spreads, consult your local KVK for approved fungicides and their correct use."],
+        "hi": ["अधिक संक्रमित पत्तियों और कटाई के बाद फसल अवशेषों को हटाकर नष्ट करें।", "शाम के समय ऊपर से सिंचाई से बचें।", "यदि रोग फैलता है, तो स्वीकृत फफूंदनाशकों और उनके सही उपयोग के लिए अपने स्थानीय KVK से सलाह लें।"],
+        "mr": ["जास्त बाधित पाने आणि काढणीनंतर पिकाचे अवशेष काढून नष्ट करा.", "संध्याकाळी वरून पाणी देणे टाळा.", "रोग पसरल्यास, मान्यताप्राप्त बुरशीनाशके आणि त्यांचा योग्य वापर यासाठी स्थानिक KVK चा सल्ला घ्या."]
+      },
+      "references": ["University of Minnesota Extension - Early blight of potato and tomato", "UC IPM - Potato early blight"]
+    },
+
+    "Potato leaf late blight": {
+      "healthy": false,
+      "crop": {"en": "Potato", "hi": "आलू", "mr": "बटाटा"},
+      "condition": {"en": "Late blight", "hi": "पछेती झुलसा", "mr": "उशिरा येणारा करपा"},
+      "pathogen": "Phytophthora infestans (water mould / oomycete)",
+      "description": {
+        "en": "Late blight is a very destructive disease of potato. In cool, wet weather it can destroy a field within days and also rots tubers. Act quickly if you suspect it.",
+        "hi": "पछेती झुलसा आलू का अत्यंत विनाशकारी रोग है। ठंडे, गीले मौसम में यह कुछ ही दिनों में पूरा खेत नष्ट कर सकता है और कंदों को भी सड़ा देता है। संदेह होने पर तुरंत कार्रवाई करें।",
+        "mr": "उशिरा येणारा करपा हा बटाट्याचा अत्यंत विनाशकारी रोग आहे. थंड, ओलसर हवामानात तो काही दिवसांत संपूर्ण शेत नष्ट करू शकतो आणि कंदही कुजवतो. संशय आल्यास त्वरित उपाय करा."
+      },
+      "symptoms": {
+        "en": ["Pale green to dark brown, water-soaked patches, often starting at leaf tips and edges.", "White, fluffy growth on the underside of leaves in humid conditions.", "Brown lesions on stems; tubers develop reddish-brown, dry rot."],
+        "hi": ["हल्के हरे से गहरे भूरे, पानी से भीगे जैसे धब्बे, जो अक्सर पत्ती के सिरों और किनारों से शुरू होते हैं।", "नम मौसम में पत्तियों की निचली सतह पर सफेद, रुई जैसी वृद्धि।", "तनों पर भूरे घाव; कंदों में लाल-भूरी सूखी सड़न।"],
+        "mr": ["फिकट हिरवे ते गडद तपकिरी, पाण्याने भिजल्यासारखे चट्टे, जे सहसा पानांच्या टोकांपासून व कडांपासून सुरू होतात.", "दमट हवामानात पानांच्या खालच्या बाजूला पांढरी, कापसासारखी वाढ.", "खोडांवर तपकिरी चट्टे; कंदांमध्ये लालसर-तपकिरी कोरडी कूज."]
+      },
+      "causes": {
+        "en": ["Infected seed tubers, cull piles and volunteer potato plants are major sources.", "Spores spread rapidly by wind and rain in cool, humid weather."],
+        "hi": ["संक्रमित बीज कंद, फेंके गए आलुओं के ढेर और अपने आप उगे आलू के पौधे मुख्य स्रोत हैं।", "ठंडे, नम मौसम में बीजाणु हवा और बारिश से तेज़ी से फैलते हैं।"],
+        "mr": ["बाधित बेणे, टाकून दिलेल्या बटाट्यांचे ढीग आणि आपोआप उगवलेली बटाट्याची रोपे हे मुख्य स्रोत आहेत.", "थंड, दमट हवामानात बीजाणू वारा व पावसाने वेगाने पसरतात."]
+      },
+      "prevention": {
+        "en": ["Plant only healthy, certified seed tubers.", "Destroy cull piles and volunteer potato plants.", "Follow local late-blight weather advisories and keep foliage as dry as possible."],
+        "hi": ["केवल स्वस्थ, प्रमाणित बीज कंद लगाएँ।", "फेंके गए आलुओं के ढेर और अपने आप उगे आलू के पौधों को नष्ट करें।", "पछेती झुलसा संबंधी स्थानीय मौसम सलाह का पालन करें और पत्तियों को यथासंभव सूखा रखें।"],
+        "mr": ["फक्त निरोगी, प्रमाणित बेणे लावा.", "टाकून दिलेल्या बटाट्यांचे ढीग आणि आपोआप उगवलेली रोपे नष्ट करा.", "उशिरा येणाऱ्या करप्याबद्दलच्या स्थानिक हवामान सल्ल्यांचे पालन करा आणि पाने शक्य तितकी कोरडी ठेवा."]
+      },
+      "management": {
+        "en": ["Remove and destroy infected plants immediately; do not compost them.", "Do not harvest tubers from infected fields while foliage is wet; store only sound tubers.", "Late blight usually requires timely fungicide protection - contact your local KVK or agriculture officer urgently for approved products."],
+        "hi": ["संक्रमित पौधों को तुरंत हटाकर नष्ट करें; उनसे कम्पोस्ट न बनाएँ।", "संक्रमित खेत में पत्तियाँ गीली होने पर खुदाई न करें; केवल स्वस्थ कंदों का भंडारण करें।", "पछेती झुलसा में आमतौर पर समय पर फफूंदनाशक सुरक्षा की ज़रूरत होती है - स्वीकृत उत्पादों के लिए तुरंत अपने स्थानीय KVK या कृषि अधिकारी से संपर्क करें।"],
+        "mr": ["बाधित रोपे लगेच काढून नष्ट करा; त्यांचे कंपोस्ट करू नका.", "बाधित शेतात पाने ओली असताना काढणी करू नका; फक्त निरोगी कंद साठवा.", "उशिरा येणाऱ्या करप्यात सहसा वेळेवर बुरशीनाशक संरक्षण आवश्यक असते - मान्यताप्राप्त उत्पादनांसाठी त्वरित स्थानिक KVK किंवा कृषी अधिकाऱ्यांशी संपर्क साधा."]
+      },
+      "references": ["Cornell Vegetable MD Online - Late blight", "ICAR-Central Potato Research Institute - Late blight advisories", "UC IPM - Potato late blight"]
+    },
+
+    "Squash Powdery mildew leaf": {
+      "healthy": false,
+      "crop": {"en": "Squash", "hi": "स्क्वैश (कद्दू वर्गीय)", "mr": "स्क्वॉश (भोपळा वर्गीय)"},
+      "condition": {"en": "Powdery mildew", "hi": "चूर्णिल आसिता (पाउडरी मिल्ड्यू)", "mr": "भुरी रोग (पावडरी मिल्ड्यू)"},
+      "pathogen": "Podosphaera xanthii and related powdery mildew fungi",
+      "description": {
+        "en": "Powdery mildew is a common fungal disease of squash, pumpkin and other cucurbits. Unlike most leaf diseases, it does not need free water on the leaves to infect.",
+        "hi": "चूर्णिल आसिता स्क्वैश, कद्दू और अन्य कद्दूवर्गीय फसलों का आम फफूंद रोग है। अधिकांश पत्ती रोगों के विपरीत, इसे संक्रमण के लिए पत्तियों पर पानी की ज़रूरत नहीं होती।",
+        "mr": "भुरी हा स्क्वॉश, भोपळा आणि इतर वेलवर्गीय पिकांचा सामान्य बुरशीजन्य रोग आहे. बहुतेक पानांच्या रोगांप्रमाणे, संसर्गासाठी त्याला पानांवर पाण्याची गरज नसते."
+      },
+      "symptoms": {
+        "en": ["White, powdery spots on the upper and lower leaf surfaces and stems.", "Spots spread until the whole leaf looks dusted with flour.", "Affected leaves turn yellow, then brown, and die early, reducing fruit quality."],
+        "hi": ["पत्तियों की ऊपरी व निचली सतह और तनों पर सफेद, चूर्णी धब्बे।", "धब्बे फैलते जाते हैं जब तक पूरी पत्ती आटे से ढकी जैसी न दिखे।", "प्रभावित पत्तियाँ पीली, फिर भूरी होकर जल्दी मर जाती हैं, जिससे फल की गुणवत्ता घटती है।"],
+        "mr": ["पानांच्या वरच्या व खालच्या बाजूला आणि खोडांवर पांढरे, भुकटीसारखे ठिपके.", "ठिपके पसरत जाऊन संपूर्ण पान पिठाने माखल्यासारखे दिसते.", "बाधित पाने पिवळी, नंतर तपकिरी होऊन लवकर मरतात, त्यामुळे फळांची गुणवत्ता घटते."]
+      },
+      "causes": {
+        "en": ["Wind-blown spores from other infected cucurbit plants.", "Dense plant growth, shade, and high humidity with moderate-to-warm temperatures favour the disease."],
+        "hi": ["अन्य संक्रमित कद्दूवर्गीय पौधों से हवा द्वारा आए बीजाणु।", "घनी बढ़वार, छाया, और मध्यम से गर्म तापमान के साथ अधिक नमी रोग को बढ़ाते हैं।"],
+        "mr": ["इतर बाधित वेलवर्गीय रोपांमधून वाऱ्याने आलेले बीजाणू.", "दाट वाढ, सावली आणि मध्यम ते उष्ण तापमानासह जास्त आर्द्रता रोग वाढवतात."]
+      },
+      "prevention": {
+        "en": ["Grow powdery-mildew-resistant or tolerant varieties.", "Plant in full sun with enough spacing for air movement.", "Remove crop debris and old infected plants at the end of the season."],
+        "hi": ["चूर्णिल आसिता-प्रतिरोधी या सहनशील किस्में उगाएँ।", "पूरी धूप वाली जगह पर, हवा के आवागमन के लिए पर्याप्त दूरी रखकर बुवाई करें।", "मौसम के अंत में फसल अवशेष और पुराने संक्रमित पौधे हटाएँ।"],
+        "mr": ["भुरी-प्रतिकारक किंवा सहनशील जाती घ्या.", "पूर्ण सूर्यप्रकाशात, हवा खेळती राहील इतके अंतर ठेवून लागवड करा.", "हंगामाच्या शेवटी पिकाचे अवशेष आणि जुनी बाधित रोपे काढून टाका."]
+      },
+      "management": {
+        "en": ["Remove the most heavily infected older leaves early.", "Start monitoring the undersides of older leaves as plants begin flowering.", "If control is needed, ask your local KVK which products are approved for cucurbits and how to use them safely."],
+        "hi": ["सबसे अधिक संक्रमित पुरानी पत्तियों को जल्दी हटाएँ।", "पौधों में फूल आना शुरू होते ही पुरानी पत्तियों की निचली सतह की निगरानी शुरू करें।", "यदि नियंत्रण आवश्यक हो, तो अपने स्थानीय KVK से पूछें कि कद्दूवर्गीय फसलों के लिए कौन से उत्पाद स्वीकृत हैं और उनका सुरक्षित उपयोग कैसे करें।"],
+        "mr": ["सर्वाधिक बाधित जुनी पाने लवकर काढून टाका.", "रोपांना फुले येऊ लागताच जुन्या पानांच्या खालच्या बाजूची पाहणी सुरू करा.", "नियंत्रण आवश्यक असल्यास, वेलवर्गीय पिकांसाठी कोणती उत्पादने मान्यताप्राप्त आहेत आणि ती सुरक्षितपणे कशी वापरावीत हे स्थानिक KVK ला विचारा."]
+      },
+      "references": ["University of Minnesota Extension - Powdery mildew of cucurbits", "UC IPM - Cucurbit powdery mildew"]
+    },
+
+    "Tomato Early blight leaf": {
+      "healthy": false,
+      "crop": {"en": "Tomato", "hi": "टमाटर", "mr": "टोमॅटो"},
+      "condition": {"en": "Early blight", "hi": "अगेती झुलसा", "mr": "लवकर येणारा करपा"},
+      "pathogen": "Alternaria solani / Alternaria linariae (fungus)",
+      "description": {
+        "en": "Early blight is a common fungal disease of tomato that starts on the older, lower leaves and moves upward, causing leaf loss.",
+        "hi": "अगेती झुलसा टमाटर का आम फफूंद रोग है जो पुरानी, निचली पत्तियों से शुरू होकर ऊपर बढ़ता है और पत्तियाँ गिरने का कारण बनता है।",
+        "mr": "लवकर येणारा करपा हा टोमॅटोचा सामान्य बुरशीजन्य रोग आहे. तो जुन्या, खालच्या पानांपासून सुरू होऊन वर पसरतो आणि पानगळ होते."
+      },
+      "symptoms": {
+        "en": ["Brown to black spots with concentric rings (target pattern) on older leaves.", "Yellowing of the leaf tissue around the spots.", "Dark, sunken lesions may form on stems and near the fruit stalk."],
+        "hi": ["पुरानी पत्तियों पर गोल छल्लों (टारगेट जैसे) वाले भूरे से काले धब्बे।", "धब्बों के आसपास पत्ती का पीला पड़ना।", "तनों पर और फल के डंठल के पास गहरे, धँसे हुए घाव बन सकते हैं।"],
+        "mr": ["जुन्या पानांवर गोल वलयांचे (निशाण्यासारखे) तपकिरी ते काळे ठिपके.", "ठिपक्यांभोवती पान पिवळे पडणे.", "खोडांवर आणि फळाच्या देठाजवळ गडद, खोलगट चट्टे तयार होऊ शकतात."]
+      },
+      "causes": {
+        "en": ["The fungus survives on infected plant debris, in soil and on some solanaceous weeds.", "Spores spread by wind and splashing water; warm, humid weather favours the disease."],
+        "hi": ["फफूंद संक्रमित पौधों के अवशेषों, मिट्टी और कुछ सोलेनेसी खरपतवारों पर जीवित रहती है।", "बीजाणु हवा और पानी की छींटों से फैलते हैं; गर्म, नम मौसम रोग को बढ़ाता है।"],
+        "mr": ["बुरशी बाधित अवशेष, माती आणि काही सोलॅनेसी तणांवर जिवंत राहते.", "बीजाणू वारा आणि पाण्याच्या शिंतोड्यांनी पसरतात; उष्ण, दमट हवामान रोग वाढवते."]
+      },
+      "prevention": {
+        "en": ["Rotate away from tomato, potato, brinjal and chilli for 2-3 years.", "Mulch the soil and stake plants to reduce soil splash onto leaves.", "Water at the base of plants (drip irrigation) rather than overhead."],
+        "hi": ["2-3 वर्षों तक टमाटर, आलू, बैंगन और मिर्च न लगाकर फसल चक्र अपनाएँ।", "मिट्टी की पत्तियों पर छींटें कम करने के लिए मल्चिंग करें और पौधों को सहारा (स्टेकिंग) दें।", "ऊपर से पानी देने के बजाय पौधों की जड़ में (ड्रिप सिंचाई) पानी दें।"],
+        "mr": ["2-3 वर्षे टोमॅटो, बटाटा, वांगी आणि मिरची न घेता पिकांची फेरपालट करा.", "मातीचे शिंतोडे पानांवर कमी उडावेत म्हणून आच्छादन (मल्चिंग) करा आणि रोपांना आधार द्या.", "वरून पाणी देण्याऐवजी रोपांच्या मुळाशी (ठिबक सिंचन) पाणी द्या."]
+      },
+      "management": {
+        "en": ["Remove infected lower leaves and destroy them away from the field.", "Clear and destroy plant debris after harvest.", "If the disease keeps spreading, consult your local KVK for approved fungicides and their correct use."],
+        "hi": ["संक्रमित निचली पत्तियाँ हटाकर खेत से दूर नष्ट करें।", "कटाई के बाद पौधों के अवशेष साफ करके नष्ट करें।", "यदि रोग फैलता रहे, तो स्वीकृत फफूंदनाशकों और उनके सही उपयोग के लिए अपने स्थानीय KVK से सलाह लें।"],
+        "mr": ["बाधित खालची पाने काढून शेतापासून दूर नष्ट करा.", "काढणीनंतर पिकाचे अवशेष साफ करून नष्ट करा.", "रोग पसरत राहिल्यास, मान्यताप्राप्त बुरशीनाशके आणि त्यांचा योग्य वापर यासाठी स्थानिक KVK चा सल्ला घ्या."]
+      },
+      "references": ["University of Minnesota Extension - Early blight of tomato", "Cornell Vegetable MD Online - Early blight of tomato"]
+    },
+
+    "Tomato Septoria leaf spot": {
+      "healthy": false,
+      "crop": {"en": "Tomato", "hi": "टमाटर", "mr": "टोमॅटो"},
+      "condition": {"en": "Septoria leaf spot", "hi": "सेप्टोरिया पत्ती धब्बा", "mr": "सेप्टोरिया पानांवरील ठिपके"},
+      "pathogen": "Septoria lycopersici (fungus)",
+      "description": {
+        "en": "Septoria leaf spot is a fungal disease that causes many small spots on tomato leaves and can lead to heavy leaf loss in wet weather. It does not usually infect the fruit.",
+        "hi": "सेप्टोरिया पत्ती धब्बा एक फफूंद रोग है जो टमाटर की पत्तियों पर कई छोटे धब्बे बनाता है और गीले मौसम में भारी मात्रा में पत्तियाँ गिरा सकता है। यह आमतौर पर फलों को संक्रमित नहीं करता।",
+        "mr": "सेप्टोरिया पानांवरील ठिपके हा बुरशीजन्य रोग टोमॅटोच्या पानांवर अनेक लहान ठिपके निर्माण करतो आणि ओलसर हवामानात मोठ्या प्रमाणात पानगळ करू शकतो. तो सहसा फळांना बाधित करत नाही."
+      },
+      "symptoms": {
+        "en": ["Many small, round spots with dark brown edges and grey or tan centres.", "Tiny black dots (fungal fruiting bodies) inside the spots.", "Lower leaves are affected first, turn yellow and fall off."],
+        "hi": ["गहरे भूरे किनारों और धूसर या हल्के भूरे केंद्र वाले कई छोटे, गोल धब्बे।", "धब्बों के अंदर छोटे काले बिंदु (फफूंद के फलनकाय)।", "निचली पत्तियाँ पहले प्रभावित होती हैं, पीली होकर गिर जाती हैं।"],
+        "mr": ["गडद तपकिरी कडा आणि करडा किंवा फिकट तपकिरी मध्य असलेले अनेक लहान, गोल ठिपके.", "ठिपक्यांच्या आत लहान काळे बिंदू (बुरशीची फलधारी रचना).", "खालची पाने आधी बाधित होतात, पिवळी पडून गळतात."]
+      },
+      "causes": {
+        "en": ["The fungus survives on infected tomato debris and solanaceous weeds.", "Splashing rain or irrigation water spreads spores; wet, humid weather favours infection."],
+        "hi": ["फफूंद संक्रमित टमाटर अवशेषों और सोलेनेसी खरपतवारों पर जीवित रहती है।", "बारिश या सिंचाई के पानी की छींटें बीजाणु फैलाती हैं; गीला, नम मौसम संक्रमण बढ़ाता है।"],
+        "mr": ["बुरशी बाधित टोमॅटोचे अवशेष आणि सोलॅनेसी तणांवर जिवंत राहते.", "पाऊस किंवा सिंचनाच्या पाण्याचे शिंतोडे बीजाणू पसरवतात; ओलसर, दमट हवामान संसर्ग वाढवते."]
+      },
+      "prevention": {
+        "en": ["Rotate tomato with non-solanaceous crops.", "Mulch, stake and space plants so leaves dry quickly.", "Control solanaceous weeds around the field."],
+        "hi": ["टमाटर के साथ गैर-सोलेनेसी फसलों का फसल चक्र अपनाएँ।", "मल्चिंग, स्टेकिंग और उचित दूरी रखें ताकि पत्तियाँ जल्दी सूखें।", "खेत के आसपास सोलेनेसी खरपतवारों को नियंत्रित करें।"],
+        "mr": ["टोमॅटोनंतर सोलॅनेसी कुळात नसलेली पिके घ्या.", "आच्छादन, आधार आणि योग्य अंतर ठेवा, म्हणजे पाने लवकर सुकतील.", "शेताभोवतीच्या सोलॅनेसी तणांचे नियंत्रण करा."]
+      },
+      "management": {
+        "en": ["Remove spotted lower leaves as soon as they appear.", "Avoid overhead watering and working among wet plants.", "If the disease is severe, ask your local KVK for approved control options."],
+        "hi": ["धब्बेदार निचली पत्तियाँ दिखते ही हटा दें।", "ऊपर से पानी देने और गीले पौधों के बीच काम करने से बचें।", "रोग गंभीर होने पर स्वीकृत नियंत्रण विकल्पों के लिए अपने स्थानीय KVK से पूछें।"],
+        "mr": ["ठिपके असलेली खालची पाने दिसताच काढून टाका.", "वरून पाणी देणे आणि ओल्या रोपांमध्ये काम करणे टाळा.", "रोग तीव्र असल्यास मान्यताप्राप्त नियंत्रण पर्यायांसाठी स्थानिक KVK ला विचारा."]
+      },
+      "references": ["University of Minnesota Extension - Septoria leaf spot of tomato", "Cornell Vegetable MD Online - Septoria leaf spot"]
+    },
+
+    "Tomato leaf bacterial spot": {
+      "healthy": false,
+      "crop": {"en": "Tomato", "hi": "टमाटर", "mr": "टोमॅटो"},
+      "condition": {"en": "Bacterial spot", "hi": "जीवाणु धब्बा रोग", "mr": "जिवाणूजन्य ठिपके रोग"},
+      "pathogen": "Xanthomonas spp. (bacteria)",
+      "description": {
+        "en": "Bacterial spot is a seed-borne bacterial disease of tomato and pepper that spreads in warm, wet weather and is difficult to control once established.",
+        "hi": "जीवाणु धब्बा टमाटर और मिर्च का बीज-जनित जीवाणु रोग है जो गर्म, गीले मौसम में फैलता है और एक बार फैलने के बाद नियंत्रित करना कठिन होता है।",
+        "mr": "जिवाणूजन्य ठिपके हा टोमॅटो आणि मिरचीचा बियाण्यांद्वारे पसरणारा जिवाणूजन्य रोग आहे. तो उष्ण, ओलसर हवामानात पसरतो आणि एकदा पसरल्यावर नियंत्रण कठीण असते."
+      },
+      "symptoms": {
+        "en": ["Small, dark, water-soaked or greasy-looking spots on leaves, sometimes with a yellow halo.", "Spots may merge and leaf areas turn yellow and die.", "Small, raised, scabby spots on green fruit."],
+        "hi": ["पत्तियों पर छोटे, गहरे, पानी से भीगे या चिकने दिखने वाले धब्बे, कभी-कभी पीले घेरे के साथ।", "धब्बे आपस में मिल सकते हैं और पत्ती के हिस्से पीले होकर मर जाते हैं।", "हरे फलों पर छोटे, उभरे हुए, पपड़ीदार धब्बे।"],
+        "mr": ["पानांवर लहान, गडद, पाण्याने भिजल्यासारखे किंवा तेलकट दिसणारे ठिपके, कधी कधी पिवळ्या कड्यासह.", "ठिपके एकत्र येऊन पानांचे भाग पिवळे पडून मरतात.", "हिरव्या फळांवर लहान, उंचावलेले, खपलीसारखे ठिपके."]
+      },
+      "causes": {
+        "en": ["Infected seed, transplants and crop debris carry the bacteria.", "Rain splash, overhead irrigation and handling wet plants spread it; warm, wet weather favours it."],
+        "hi": ["संक्रमित बीज, पौध और फसल अवशेष जीवाणु को ले जाते हैं।", "बारिश की छींटें, ऊपर से सिंचाई और गीले पौधों को छूना इसे फैलाते हैं; गर्म, गीला मौसम इसे बढ़ाता है।"],
+        "mr": ["बाधित बियाणे, रोपे आणि पिकाचे अवशेष जिवाणू वाहून नेतात.", "पावसाचे शिंतोडे, वरून पाणी देणे आणि ओल्या रोपांना हाताळणे यामुळे तो पसरतो; उष्ण, ओलसर हवामान तो वाढवते."]
+      },
+      "prevention": {
+        "en": ["Use certified disease-free seed and healthy transplants.", "Rotate away from tomato and pepper for 2-3 years.", "Use drip irrigation and avoid working with wet plants."],
+        "hi": ["प्रमाणित रोग-मुक्त बीज और स्वस्थ पौध का उपयोग करें।", "2-3 वर्षों तक टमाटर और मिर्च न लगाकर फसल चक्र अपनाएँ।", "ड्रिप सिंचाई करें और गीले पौधों के साथ काम करने से बचें।"],
+        "mr": ["प्रमाणित रोगमुक्त बियाणे आणि निरोगी रोपे वापरा.", "2-3 वर्षे टोमॅटो आणि मिरची न घेता फेरपालट करा.", "ठिबक सिंचन करा आणि ओल्या रोपांसोबत काम करणे टाळा."]
+      },
+      "management": {
+        "en": ["Remove badly infected plants and destroy crop debris after harvest.", "Disinfect tools and stakes between seasons.", "Sprays only suppress bacterial spot and cannot cure infected leaves - consult your local KVK before using any product."],
+        "hi": ["अधिक संक्रमित पौधों को हटाएँ और कटाई के बाद फसल अवशेष नष्ट करें।", "मौसमों के बीच औज़ारों और सहारा-डंडों को कीटाणुरहित करें।", "छिड़काव जीवाणु धब्बे को केवल दबाते हैं, संक्रमित पत्तियों को ठीक नहीं कर सकते - किसी भी उत्पाद के उपयोग से पहले अपने स्थानीय KVK से सलाह लें।"],
+        "mr": ["जास्त बाधित रोपे काढा आणि काढणीनंतर पिकाचे अवशेष नष्ट करा.", "हंगामांदरम्यान अवजारे आणि आधाराच्या काठ्या निर्जंतुक करा.", "फवारणी जिवाणूजन्य ठिपके फक्त दाबते, बाधित पाने बरी करू शकत नाही - कोणतेही उत्पादन वापरण्यापूर्वी स्थानिक KVK चा सल्ला घ्या."]
+      },
+      "references": ["Penn State Extension - Bacterial spot of tomato and pepper", "Cornell Vegetable MD Online - Bacterial spot"]
+    },
+
+    "Tomato leaf late blight": {
+      "healthy": false,
+      "crop": {"en": "Tomato", "hi": "टमाटर", "mr": "टोमॅटो"},
+      "condition": {"en": "Late blight", "hi": "पछेती झुलसा", "mr": "उशिरा येणारा करपा"},
+      "pathogen": "Phytophthora infestans (water mould / oomycete)",
+      "description": {
+        "en": "Late blight is a fast-spreading, highly destructive disease of tomato and potato. In cool, wet weather it can kill plants within days. Act quickly if you suspect it.",
+        "hi": "पछेती झुलसा टमाटर और आलू का तेज़ी से फैलने वाला, अत्यंत विनाशकारी रोग है। ठंडे, गीले मौसम में यह कुछ ही दिनों में पौधों को मार सकता है। संदेह होने पर तुरंत कार्रवाई करें।",
+        "mr": "उशिरा येणारा करपा हा टोमॅटो आणि बटाट्याचा वेगाने पसरणारा, अत्यंत विनाशकारी रोग आहे. थंड, ओलसर हवामानात तो काही दिवसांत रोपे मारू शकतो. संशय आल्यास त्वरित उपाय करा."
+      },
+      "symptoms": {
+        "en": ["Large, irregular, greenish-grey to brown water-soaked patches on leaves.", "White, fuzzy growth on the underside of leaves in humid weather.", "Brown-black lesions on stems and firm, greasy brown patches on fruit."],
+        "hi": ["पत्तियों पर बड़े, अनियमित, हरे-धूसर से भूरे, पानी से भीगे जैसे धब्बे।", "नम मौसम में पत्तियों की निचली सतह पर सफेद, रोएँदार वृद्धि।", "तनों पर भूरे-काले घाव और फलों पर सख्त, चिकने भूरे धब्बे।"],
+        "mr": ["पानांवर मोठे, अनियमित, हिरवट-करडे ते तपकिरी, पाण्याने भिजल्यासारखे चट्टे.", "दमट हवामानात पानांच्या खालच्या बाजूला पांढरी, लवदार वाढ.", "खोडांवर तपकिरी-काळे चट्टे आणि फळांवर कडक, तेलकट तपकिरी डाग."]
+      },
+      "causes": {
+        "en": ["Spores come from infected tomato or potato plants, including volunteer potatoes and cull piles.", "Cool, humid weather with wet leaves allows very rapid spread by wind and rain."],
+        "hi": ["बीजाणु संक्रमित टमाटर या आलू के पौधों से आते हैं, जिनमें अपने आप उगे आलू और फेंके गए आलुओं के ढेर भी शामिल हैं।", "ठंडे, नम मौसम में गीली पत्तियों के कारण यह हवा और बारिश से बहुत तेज़ी से फैलता है।"],
+        "mr": ["बीजाणू बाधित टोमॅटो किंवा बटाट्याच्या रोपांमधून येतात, ज्यात आपोआप उगवलेले बटाटे आणि टाकलेल्या बटाट्यांचे ढीगही येतात.", "थंड, दमट हवामानात ओल्या पानांमुळे तो वारा व पावसाने अतिशय वेगाने पसरतो."]
+      },
+      "prevention": {
+        "en": ["Use healthy transplants and resistant varieties where available.", "Keep tomato away from potato fields and destroy volunteer potatoes.", "Space and stake plants, and water at the base so the foliage stays dry."],
+        "hi": ["स्वस्थ पौध और जहाँ उपलब्ध हों, प्रतिरोधी किस्मों का उपयोग करें।", "टमाटर को आलू के खेतों से दूर रखें और अपने आप उगे आलू नष्ट करें।", "पौधों में दूरी रखें, सहारा दें और जड़ में पानी दें ताकि पत्तियाँ सूखी रहें।"],
+        "mr": ["निरोगी रोपे आणि उपलब्ध असल्यास प्रतिकारक जाती वापरा.", "टोमॅटो बटाट्याच्या शेतांपासून दूर ठेवा आणि आपोआप उगवलेले बटाटे नष्ट करा.", "रोपांमध्ये अंतर ठेवा, आधार द्या आणि मुळाशी पाणी द्या, म्हणजे पाने कोरडी राहतील."]
+      },
+      "management": {
+        "en": ["Remove and destroy infected plants immediately (bag or bury them; do not compost).", "Warn neighbouring growers, because the disease spreads between farms.", "Late blight usually needs timely fungicide protection - contact your local KVK or agriculture officer urgently for approved products."],
+        "hi": ["संक्रमित पौधों को तुरंत हटाकर नष्ट करें (थैले में बंद करें या गाड़ दें; कम्पोस्ट न बनाएँ)।", "पड़ोसी किसानों को सूचित करें, क्योंकि यह रोग खेतों के बीच फैलता है।", "पछेती झुलसा में आमतौर पर समय पर फफूंदनाशक सुरक्षा की ज़रूरत होती है - स्वीकृत उत्पादों के लिए तुरंत अपने स्थानीय KVK या कृषि अधिकारी से संपर्क करें।"],
+        "mr": ["बाधित रोपे लगेच काढून नष्ट करा (पिशवीत बंद करा किंवा पुरा; कंपोस्ट करू नका).", "शेजारच्या शेतकऱ्यांना कळवा, कारण हा रोग शेतांमध्ये पसरतो.", "उशिरा येणाऱ्या करप्यात सहसा वेळेवर बुरशीनाशक संरक्षण आवश्यक असते - मान्यताप्राप्त उत्पादनांसाठी त्वरित स्थानिक KVK किंवा कृषी अधिकाऱ्यांशी संपर्क साधा."]
+      },
+      "references": ["Cornell Vegetable MD Online - Late blight of tomato", "University of Minnesota Extension - Late blight"]
+    },
+
+    "Tomato leaf mosaic virus": {
+      "healthy": false,
+      "crop": {"en": "Tomato", "hi": "टमाटर", "mr": "टोमॅटो"},
+      "condition": {"en": "Mosaic virus", "hi": "मोज़ेक वायरस (विषाणु)", "mr": "मोझॅक विषाणू"},
+      "pathogen": "Tomato mosaic virus (ToMV) / Tobacco mosaic virus (TMV)",
+      "description": {
+        "en": "Mosaic virus disease causes a mottled light- and dark-green pattern on tomato leaves. The virus is very stable and spreads easily on hands, tools and clothing. There is no cure for infected plants.",
+        "hi": "मोज़ेक विषाणु रोग टमाटर की पत्तियों पर हल्के और गहरे हरे रंग का चितकबरा पैटर्न बनाता है। यह विषाणु बहुत स्थिर है और हाथों, औज़ारों और कपड़ों से आसानी से फैलता है। संक्रमित पौधों का कोई इलाज नहीं है।",
+        "mr": "मोझॅक विषाणू रोगामुळे टोमॅटोच्या पानांवर फिकट व गडद हिरव्या रंगाचा चट्टेदार नमुना दिसतो. हा विषाणू खूप टिकाऊ असून हात, अवजारे आणि कपड्यांद्वारे सहज पसरतो. बाधित रोपांवर कोणताही इलाज नाही."
+      },
+      "symptoms": {
+        "en": ["Light- and dark-green mottling (mosaic) on leaves.", "Leaves may be curled, wrinkled, narrow or fern-like.", "Stunted plants, reduced fruit set, and uneven fruit ripening."],
+        "hi": ["पत्तियों पर हल्के और गहरे हरे रंग के चितकबरे धब्बे (मोज़ेक)।", "पत्तियाँ मुड़ी, सिकुड़ी, संकरी या फर्न जैसी हो सकती हैं।", "पौधों का बौनापन, कम फल लगना और फलों का असमान पकना।"],
+        "mr": ["पानांवर फिकट व गडद हिरव्या रंगाचे चट्टे (मोझॅक).", "पाने वळलेली, सुरकुतलेली, अरुंद किंवा नेच्यासारखी होऊ शकतात.", "रोपांची खुंटलेली वाढ, कमी फळधारणा आणि फळे असमान पिकणे."]
+      },
+      "causes": {
+        "en": ["Infected seed and transplants.", "Mechanical spread by hands, tools, clothing and plant-to-plant contact; the virus survives in plant debris."],
+        "hi": ["संक्रमित बीज और पौध।", "हाथों, औज़ारों, कपड़ों और पौधों के आपसी संपर्क से यांत्रिक प्रसार; विषाणु पौधों के अवशेषों में जीवित रहता है।"],
+        "mr": ["बाधित बियाणे आणि रोपे.", "हात, अवजारे, कपडे आणि रोपांच्या परस्पर संपर्कातून यांत्रिक प्रसार; विषाणू पिकाच्या अवशेषांमध्ये टिकून राहतो."]
+      },
+      "prevention": {
+        "en": ["Use certified virus-free seed and resistant varieties where available.", "Wash hands with soap and disinfect tools before handling plants.", "Do not use tobacco while working with tomato plants."],
+        "hi": ["प्रमाणित विषाणु-मुक्त बीज और जहाँ उपलब्ध हों, प्रतिरोधी किस्मों का उपयोग करें।", "पौधों को छूने से पहले साबुन से हाथ धोएँ और औज़ारों को कीटाणुरहित करें।", "टमाटर के पौधों के साथ काम करते समय तंबाकू का उपयोग न करें।"],
+        "mr": ["प्रमाणित विषाणूमुक्त बियाणे आणि उपलब्ध असल्यास प्रतिकारक जाती वापरा.", "रोपे हाताळण्यापूर्वी साबणाने हात धुवा आणि अवजारे निर्जंतुक करा.", "टोमॅटोच्या रोपांसोबत काम करताना तंबाखूचा वापर करू नका."]
+      },
+      "management": {
+        "en": ["Remove and destroy infected plants carefully, handling them last.", "Remove all plant debris after the crop.", "No spray can cure a virus-infected plant; consult your local KVK for advice on resistant varieties."],
+        "hi": ["संक्रमित पौधों को सावधानी से हटाकर नष्ट करें, उन्हें सबसे अंत में छुएँ।", "फसल के बाद सभी पौध अवशेष हटाएँ।", "कोई भी छिड़काव विषाणु-संक्रमित पौधे को ठीक नहीं कर सकता; प्रतिरोधी किस्मों की सलाह के लिए अपने स्थानीय KVK से संपर्क करें।"],
+        "mr": ["बाधित रोपे काळजीपूर्वक काढून नष्ट करा, ती सर्वात शेवटी हाताळा.", "पीक संपल्यानंतर सर्व अवशेष काढून टाका.", "कोणतीही फवारणी विषाणूबाधित रोप बरे करू शकत नाही; प्रतिकारक जातींच्या सल्ल्यासाठी स्थानिक KVK शी संपर्क साधा."]
+      },
+      "references": ["University of Minnesota Extension - Tomato mosaic virus", "APS - Tobacco and tomato mosaic viruses"]
+    },
+
+    "Tomato leaf yellow virus": {
+      "healthy": false,
+      "crop": {"en": "Tomato", "hi": "टमाटर", "mr": "टोमॅटो"},
+      "condition": {"en": "Yellow leaf curl virus", "hi": "पीला पत्ती मोड़क विषाणु (येलो लीफ कर्ल)", "mr": "पिवळा पर्णगुंडाळी विषाणू (येलो लीफ कर्ल)"},
+      "pathogen": "Tomato yellow leaf curl virus (TYLCV) and related begomoviruses, transmitted by whitefly",
+      "description": {
+        "en": "Tomato yellow leaf curl is a viral disease spread by whiteflies. Plants infected when young can become severely stunted and produce little fruit. There is no cure for infected plants.",
+        "hi": "टमाटर का पीला पत्ती मोड़क एक विषाणु रोग है जो सफेद मक्खी से फैलता है। कम उम्र में संक्रमित पौधे बहुत बौने रह सकते हैं और बहुत कम फल देते हैं। संक्रमित पौधों का कोई इलाज नहीं है।",
+        "mr": "टोमॅटोचा पिवळा पर्णगुंडाळी हा पांढऱ्या माशीद्वारे पसरणारा विषाणूजन्य रोग आहे. लहान वयात बाधित झालेली रोपे खूप खुजी राहू शकतात आणि फार कमी फळे देतात. बाधित रोपांवर कोणताही इलाज नाही."
+      },
+      "symptoms": {
+        "en": ["Upward curling and cupping of leaves.", "Yellowing of leaf edges and between veins; leaves are smaller than normal.", "Stunted, bushy plants with flower drop and few fruits."],
+        "hi": ["पत्तियों का ऊपर की ओर मुड़ना और प्याले जैसा होना।", "पत्ती के किनारों और नसों के बीच पीलापन; पत्तियाँ सामान्य से छोटी।", "बौने, झाड़ीदार पौधे, फूल झड़ना और बहुत कम फल।"],
+        "mr": ["पाने वरच्या दिशेने गुंडाळणे आणि कपासारखी होणे.", "पानांच्या कडा आणि शिरांमधील भाग पिवळा पडणे; पाने नेहमीपेक्षा लहान.", "खुजी, झुडपासारखी रोपे, फुलगळ आणि फार कमी फळे."]
+      },
+      "causes": {
+        "en": ["The virus is transmitted by the whitefly Bemisia tabaci.", "Infected transplants and nearby infected plants or weeds act as sources."],
+        "hi": ["विषाणु सफेद मक्खी (बेमिसिया टबैसी) द्वारा फैलाया जाता है।", "संक्रमित पौध और आसपास के संक्रमित पौधे या खरपतवार स्रोत का काम करते हैं।"],
+        "mr": ["विषाणू पांढरी माशी (बेमिसिया टबॅसी) द्वारे पसरतो.", "बाधित रोपे आणि जवळची बाधित रोपे किंवा तणे स्रोत म्हणून काम करतात."]
+      },
+      "prevention": {
+        "en": ["Grow resistant or tolerant varieties where available.", "Raise seedlings under insect-proof net so they are free of whiteflies.", "Keep the field and its borders free of weeds and old crop plants."],
+        "hi": ["जहाँ उपलब्ध हों, प्रतिरोधी या सहनशील किस्में उगाएँ।", "पौध को कीट-रोधी जाली के नीचे तैयार करें ताकि वह सफेद मक्खी से मुक्त रहे।", "खेत और उसकी मेड़ों को खरपतवार और पुरानी फसल के पौधों से मुक्त रखें।"],
+        "mr": ["उपलब्ध असल्यास प्रतिकारक किंवा सहनशील जाती घ्या.", "रोपे कीटरोधक जाळीखाली तयार करा, म्हणजे ती पांढऱ्या माशीपासून मुक्त राहतील.", "शेत आणि बांध तण आणि जुन्या पिकांच्या रोपांपासून मुक्त ठेवा."]
+      },
+      "management": {
+        "en": ["Remove and destroy infected plants early to reduce spread.", "Monitor whiteflies, for example with yellow sticky traps.", "No spray can cure infected plants; for whitefly control options approved in your area, consult your local KVK."],
+        "hi": ["प्रसार कम करने के लिए संक्रमित पौधों को जल्दी हटाकर नष्ट करें।", "सफेद मक्खी की निगरानी करें, जैसे पीले चिपचिपे ट्रैप से।", "कोई भी छिड़काव संक्रमित पौधों को ठीक नहीं कर सकता; अपने क्षेत्र में स्वीकृत सफेद मक्खी नियंत्रण विकल्पों के लिए स्थानीय KVK से सलाह लें।"],
+        "mr": ["प्रसार कमी करण्यासाठी बाधित रोपे लवकर काढून नष्ट करा.", "पांढऱ्या माशीवर लक्ष ठेवा, उदा. पिवळे चिकट सापळे वापरून.", "कोणतीही फवारणी बाधित रोपे बरी करू शकत नाही; आपल्या भागात मान्यताप्राप्त पांढरी माशी नियंत्रण पर्यायांसाठी स्थानिक KVK चा सल्ला घ्या."]
+      },
+      "references": ["UC IPM - Tomato yellow leaf curl", "University of Florida IFAS Extension - Tomato yellow leaf curl virus"]
+    },
+
+    "Tomato mold leaf": {
+      "healthy": false,
+      "crop": {"en": "Tomato", "hi": "टमाटर", "mr": "टोमॅटो"},
+      "condition": {"en": "Leaf mold", "hi": "पत्ती फफूंद (लीफ मोल्ड)", "mr": "पानांवरील बुरशी (लीफ मोल्ड)"},
+      "pathogen": "Passalora fulva (syn. Fulvia fulva, Cladosporium fulvum) (fungus)",
+      "description": {
+        "en": "Leaf mold is a fungal disease of tomato that is most common in greenhouses, polyhouses and other places with very high humidity.",
+        "hi": "पत्ती फफूंद टमाटर का एक फफूंद रोग है जो ग्रीनहाउस, पॉलीहाउस और बहुत अधिक नमी वाले स्थानों में सबसे अधिक होता है।",
+        "mr": "पानांवरील बुरशी हा टोमॅटोचा बुरशीजन्य रोग आहे जो हरितगृह, पॉलिहाऊस आणि अतिशय जास्त आर्द्रता असलेल्या ठिकाणी सर्वाधिक आढळतो."
+      },
+      "symptoms": {
+        "en": ["Pale green to yellow spots on the upper leaf surface.", "Olive-green to brown, velvety mould on the underside of the spots.", "Leaves turn yellow, wither and drop, starting with older leaves."],
+        "hi": ["पत्ती की ऊपरी सतह पर हल्के हरे से पीले धब्बे।", "धब्बों के निचले हिस्से पर जैतूनी-हरी से भूरी, मखमली फफूंद।", "पुरानी पत्तियों से शुरू होकर पत्तियाँ पीली होकर मुरझाती और गिरती हैं।"],
+        "mr": ["पानाच्या वरच्या बाजूला फिकट हिरवे ते पिवळे ठिपके.", "ठिपक्यांच्या खालच्या बाजूला ऑलिव्ह-हिरवी ते तपकिरी, मखमली बुरशी.", "जुन्या पानांपासून सुरू होऊन पाने पिवळी पडून कोमेजतात आणि गळतात."]
+      },
+      "causes": {
+        "en": ["Relative humidity above about 85% and poor air circulation.", "Spores survive on crop debris and greenhouse structures and spread by air, water and workers."],
+        "hi": ["लगभग 85% से अधिक सापेक्ष आर्द्रता और कम वायु संचार।", "बीजाणु फसल अवशेषों और ग्रीनहाउस संरचनाओं पर जीवित रहते हैं और हवा, पानी व कामगारों से फैलते हैं।"],
+        "mr": ["सुमारे 85% पेक्षा जास्त सापेक्ष आर्द्रता आणि कमी हवा खेळती असणे.", "बीजाणू पिकाचे अवशेष आणि हरितगृहाच्या रचनांवर टिकून राहतात आणि हवा, पाणी व कामगारांद्वारे पसरतात."]
+      },
+      "prevention": {
+        "en": ["Ventilate greenhouses and polyhouses well to lower humidity.", "Give plants enough spacing and prune lower leaves to improve air flow.", "Grow resistant varieties where available and water at the base of plants."],
+        "hi": ["नमी कम करने के लिए ग्रीनहाउस और पॉलीहाउस में अच्छा वायु-संचार रखें।", "पौधों को पर्याप्त दूरी दें और हवा के बहाव के लिए निचली पत्तियों की छँटाई करें।", "जहाँ उपलब्ध हों, प्रतिरोधी किस्में उगाएँ और पौधों की जड़ में पानी दें।"],
+        "mr": ["आर्द्रता कमी करण्यासाठी हरितगृह आणि पॉलिहाऊसमध्ये चांगले वायुवीजन ठेवा.", "रोपांना पुरेसे अंतर द्या आणि हवा खेळती राहावी म्हणून खालच्या पानांची छाटणी करा.", "उपलब्ध असल्यास प्रतिकारक जाती घ्या आणि रोपांच्या मुळाशी पाणी द्या."]
+      },
+      "management": {
+        "en": ["Remove and destroy infected leaves.", "Clean the greenhouse and remove all crop debris between crops.", "If the disease continues, ask your local KVK for approved control options."],
+        "hi": ["संक्रमित पत्तियों को हटाकर नष्ट करें।", "फसलों के बीच ग्रीनहाउस की सफाई करें और सभी फसल अवशेष हटाएँ।", "यदि रोग जारी रहे, तो स्वीकृत नियंत्रण विकल्पों के लिए अपने स्थानीय KVK से पूछें।"],
+        "mr": ["बाधित पाने काढून नष्ट करा.", "दोन पिकांदरम्यान हरितगृह स्वच्छ करा आणि सर्व अवशेष काढून टाका.", "रोग सुरू राहिल्यास मान्यताप्राप्त नियंत्रण पर्यायांसाठी स्थानिक KVK ला विचारा."]
+      },
+      "references": ["University of Minnesota Extension - Leaf mold of tomato", "Cornell Vegetable MD Online - Tomato leaf mold"]
+    },
+
+    "grape leaf black rot": {
+      "healthy": false,
+      "crop": {"en": "Grape", "hi": "अंगूर", "mr": "द्राक्ष"},
+      "condition": {"en": "Black rot", "hi": "काला सड़न (ब्लैक रॉट)", "mr": "काळी कूज (ब्लॅक रॉट)"},
+      "pathogen": "Guignardia bidwellii (Phyllosticta ampelicida) (fungus)",
+      "description": {
+        "en": "Black rot is a fungal disease of grapevines that affects leaves, shoots and berries. Infected berries shrivel into hard, black 'mummies' that carry the disease to the next season.",
+        "hi": "काला सड़न अंगूर की बेलों का एक फफूंद रोग है जो पत्तियों, टहनियों और दानों को प्रभावित करता है। संक्रमित दाने सिकुड़कर सख्त, काले 'ममी' बन जाते हैं जो रोग को अगले मौसम तक ले जाते हैं।",
+        "mr": "काळी कूज हा द्राक्षवेलींचा बुरशीजन्य रोग असून तो पाने, फुटवे आणि मण्यांना बाधित करतो. बाधित मणी आकसून कडक, काळे 'ममी' बनतात जे रोग पुढील हंगामापर्यंत नेतात."
+      },
+      "symptoms": {
+        "en": ["Small, round, reddish-brown to tan spots on leaves with a dark border.", "Tiny black dots (fungal fruiting bodies) in the spots.", "Berries turn brown, then shrivel into hard black mummies."],
+        "hi": ["पत्तियों पर गहरे किनारे वाले छोटे, गोल, लाल-भूरे से हल्के भूरे धब्बे।", "धब्बों में छोटे काले बिंदु (फफूंद के फलनकाय)।", "दाने भूरे होकर सिकुड़ जाते हैं और सख्त काले ममी बन जाते हैं।"],
+        "mr": ["पानांवर गडद कडा असलेले लहान, गोल, लालसर-तपकिरी ते फिकट तपकिरी ठिपके.", "ठिपक्यांमध्ये लहान काळे बिंदू (बुरशीची फलधारी रचना).", "मणी तपकिरी होऊन आकसतात आणि कडक काळे ममी बनतात."]
+      },
+      "causes": {
+        "en": ["The fungus survives in mummified berries and infected canes.", "Spores are released and spread during warm, rainy weather."],
+        "hi": ["फफूंद सूखे (ममी) दानों और संक्रमित टहनियों में जीवित रहती है।", "गर्म, बरसाती मौसम में बीजाणु निकलते और फैलते हैं।"],
+        "mr": ["बुरशी ममी झालेले मणी आणि बाधित काड्यांमध्ये जिवंत राहते.", "उष्ण, पावसाळी हवामानात बीजाणू बाहेर पडतात आणि पसरतात."]
+      },
+      "prevention": {
+        "en": ["Remove and destroy mummified berries from vines and the ground.", "Prune out infected canes during the dormant season.", "Train and prune vines to keep the canopy open so leaves dry quickly."],
+        "hi": ["बेलों और ज़मीन से सूखे (ममी) दाने हटाकर नष्ट करें।", "सुप्त अवस्था में संक्रमित टहनियों की छँटाई करें।", "बेलों को इस तरह साधें और छाँटें कि छतरी खुली रहे और पत्तियाँ जल्दी सूखें।"],
+        "mr": ["वेलींवरील आणि जमिनीवरील ममी झालेले मणी काढून नष्ट करा.", "सुप्त काळात बाधित काड्यांची छाटणी करा.", "वेलींना अशा प्रकारे वळण द्या व छाटणी करा की छत मोकळे राहील आणि पाने लवकर सुकतील."]
+      },
+      "management": {
+        "en": ["Remove infected leaves and clusters during the season.", "Control weeds and keep good air movement in the vineyard.", "Protection is most important from bud break until berries begin to ripen - consult your local KVK or grape research station for an approved spray programme."],
+        "hi": ["मौसम के दौरान संक्रमित पत्तियाँ और गुच्छे हटाएँ।", "खरपतवार नियंत्रित करें और बाग में अच्छा वायु-संचार रखें।", "कलियाँ फूटने से लेकर दाने पकने की शुरुआत तक सुरक्षा सबसे महत्वपूर्ण है - स्वीकृत छिड़काव कार्यक्रम के लिए अपने स्थानीय KVK या अंगूर अनुसंधान केंद्र से सलाह लें।"],
+        "mr": ["हंगामात बाधित पाने आणि घड काढून टाका.", "तणांचे नियंत्रण करा आणि बागेत हवा खेळती ठेवा.", "डोळे फुटण्यापासून मणी पिकू लागेपर्यंत संरक्षण सर्वात महत्त्वाचे असते - मान्यताप्राप्त फवारणी कार्यक्रमासाठी स्थानिक KVK किंवा द्राक्ष संशोधन केंद्राचा सल्ला घ्या."]
+      },
+      "references": ["Cornell Fruit Resources - Black rot of grapes", "University of Minnesota Extension - Black rot of grape", "ICAR-National Research Centre for Grapes"]
+    }
+  }
+}

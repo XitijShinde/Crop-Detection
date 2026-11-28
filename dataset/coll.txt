@@ -1,0 +1,6 @@
+train/apple rust leaf/car1.jpg
+train/blueberry leaf/blueberry-leaf.jpg
+train/blueberry leaf/blueberry-leaves.jpg
+train/corn leaf blight/northern-corn-leaf-blight.jpg
+train/peach leaf/peach-leaf.jpg
+train/potato leaf early blight/potato-blight-phytophora-infestans-close-up-of-infected-leaf-showing-a60hxn.jpg

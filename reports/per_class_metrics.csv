@@ -1,0 +1,28 @@
+class,train_images,test_images,precision,recall,f1,policy_coverage,reliability
+Apple leaf,68,9,0.4444444444444444,0.8888888888888888,0.5925925925925926,0.7777777777777778,very small test set - metric unstable
+Apple rust leaf,65,10,0.8571428571428571,0.6,0.7058823529411765,0.6,ok
+Apple Scab Leaf,68,10,0.7142857142857143,0.5,0.5882352941176471,0.6,ok
+Bell_pepper leaf,44,8,0.7,0.875,0.7777777777777778,0.625,few training images; very small test set - metric unstable
+Bell_pepper leaf spot,48,9,0.6,0.3333333333333333,0.42857142857142855,0.8888888888888888,few training images; very small test set - metric unstable; poor test performance
+Blueberry leaf,87,11,0.7,0.6363636363636364,0.6666666666666666,0.5454545454545454,ok
+Cherry leaf,40,10,1.0,0.2,0.3333333333333333,0.8,few training images; poor test performance
+Corn Gray leaf spot,51,4,0.125,0.25,0.16666666666666666,1.0,very small test set - metric unstable; poor test performance
+Corn leaf blight,144,12,0.6363636363636364,0.5833333333333334,0.6086956521739131,1.0,ok
+Corn rust leaf,88,10,1.0,0.8,0.8888888888888888,0.8,ok
+grape leaf,47,12,0.9230769230769231,1.0,0.96,1.0,few training images
+grape leaf black rot,46,8,1.0,0.875,0.9333333333333333,0.75,few training images; very small test set - metric unstable
+Peach leaf,83,9,0.8888888888888888,0.8888888888888888,0.8888888888888888,0.8888888888888888,very small test set - metric unstable
+Potato leaf early blight,81,8,0.5714285714285714,0.5,0.5333333333333333,1.0,very small test set - metric unstable
+Potato leaf late blight,74,8,0.36363636363636365,0.5,0.42105263157894735,0.875,very small test set - metric unstable; poor test performance
+Raspberry leaf,92,7,0.875,1.0,0.9333333333333333,1.0,very small test set - metric unstable
+Soyabean leaf,46,8,1.0,0.625,0.7692307692307693,0.75,few training images; very small test set - metric unstable
+Squash Powdery mildew leaf,102,6,0.8571428571428571,1.0,0.9230769230769231,1.0,very small test set - metric unstable
+Strawberry leaf,73,8,0.8888888888888888,1.0,0.9411764705882353,1.0,very small test set - metric unstable
+Tomato Early blight leaf,57,9,0.7272727272727273,0.8888888888888888,0.8,0.8888888888888888,very small test set - metric unstable
+Tomato leaf,47,8,0.8333333333333334,0.625,0.7142857142857143,0.625,few training images; very small test set - metric unstable
+Tomato leaf bacterial spot,80,9,0.18181818181818182,0.2222222222222222,0.2,0.6666666666666666,very small test set - metric unstable; poor test performance
+Tomato leaf late blight,76,10,0.625,0.5,0.5555555555555556,0.7,ok
+Tomato leaf mosaic virus,36,10,0.7142857142857143,0.5,0.5882352941176471,0.6,few training images
+Tomato leaf yellow virus,54,6,0.8571428571428571,1.0,0.9230769230769231,0.8333333333333334,very small test set - metric unstable
+Tomato mold leaf,69,6,0.4444444444444444,0.6666666666666666,0.5333333333333333,0.5,very small test set - metric unstable
+Tomato Septoria leaf spot,107,11,0.6,0.8181818181818182,0.6923076923076923,0.8181818181818182,ok

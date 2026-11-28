@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}About - Kheti Check{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container narrow reveal">
+    <span class="pill"><svg class="ic"><use href="#i-leaf"/></svg>Kheti Check</span>
+    <h1 data-i18n="about_title">About Kheti Check</h1>
+    <p class="lead" data-i18n="about_intro"></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container about-grid">
+    <article class="card reveal"><div class="icon-badge"><svg class="ic"><use href="#i-scan"/></svg></div>
+      <h2 data-i18n="about_what_title">What it does</h2><p data-i18n="about_what_text"></p></article>
+    <article class="card reveal"><div class="icon-badge"><svg class="ic"><use href="#i-bolt"/></svg></div>
+      <h2 data-i18n="about_how_title">How image-based detection works</h2><p data-i18n="about_how_text"></p></article>
+    <article class="card reveal"><div class="icon-badge"><svg class="ic"><use href="#i-book"/></svg></div>
+      <h2 data-i18n="about_dataset_title">Dataset</h2><p data-i18n="about_dataset_text"></p></article>
+    <article class="card reveal"><div class="icon-badge"><svg class="ic"><use href="#i-shield"/></svg></div>
+      <h2 data-i18n="about_model_title">Model</h2><p data-i18n="about_model_text"></p></article>
+  </div>
+</section>
+
+{% if metrics.official_test %}
+<section class="section section-tint">
+  <div class="container narrow reveal">
+    <h2 data-i18n="about_perf_title">Measured performance</h2>
+    <p data-i18n="about_perf_text"></p>
+    <div class="metric-grid">
+      <div class="card metric"><b>{{ '%.1f' % (metrics.official_test.accuracy * 100) }}%</b><span data-i18n="about_perf_acc">Test accuracy</span></div>
+      <div class="card metric"><b>{{ '%.2f' % metrics.official_test.macro_f1 }}</b><span data-i18n="about_perf_f1">Macro F1-score</span></div>
+      <div class="card metric"><b>{{ '%.0f' % (metrics.official_test.policy_coverage * 100) }}%</b><span data-i18n="about_perf_cov"></span></div>
+      <div class="card metric"><b>{{ '%.1f' % (metrics.official_test.policy_selective_accuracy * 100) }}%</b><span data-i18n="about_perf_selacc"></span></div>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="section">
+  <div class="container narrow reveal">
+    <h2 data-i18n="about_limits_title">Limitations</h2>
+    <ul class="limits">
+      {% for i in range(1, 7) %}<li><svg class="ic"><use href="#i-alert"/></svg><span data-i18n="about_limit{{ i }}"></span></li>{% endfor %}
+    </ul>
+
+    <h2 data-i18n="about_citation_title">Dataset citation and licence</h2>
+    <blockquote class="citation">
+      Davinder Singh, Naman Jain, Pranjali Jain, Pratik Kayal, Sudhakar Kumawat and Nipun Batra. 2020.
+      <i>PlantDoc: A Dataset for Visual Plant Disease Detection.</i> In Proceedings of the 7th ACM IKDD CoDS and
+      25th COMAD (CoDS COMAD 2020), pp. 249-253. https://doi.org/10.1145/3371158.3371196<br>
+      Repository: <a href="https://github.com/pratikkayal/PlantDoc-Dataset" target="_blank" rel="noopener">github.com/pratikkayal/PlantDoc-Dataset</a>
+    </blockquote>
+    <p data-i18n="about_licence_text"></p>
+    <p><a class="btn btn-primary" href="{{ url_for('index') }}#diagnose"><svg class="ic"><use href="#i-camera"/></svg><span data-i18n="hero_cta">Check a leaf now</span></a></p>
+  </div>
+</section>
+{% endblock %}

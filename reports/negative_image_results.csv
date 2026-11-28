@@ -1,0 +1,61 @@
+file,label,policy_status,policy_reason,top_class,confidence,domain_similarity,correct,source,licence
+lake_1.jpg,lake,uncertain,not_similar_to_supported_leaves,Corn leaf blight,0.1683,0.2244,False,"https://commons.wikimedia.org/wiki/File:Gangabal_Lake,_India,_by_George_Strahan.jpg",Public domain
+lake_2.jpg,lake,uncertain,not_similar_to_supported_leaves,Blueberry leaf,0.1578,0.1966,False,"https://commons.wikimedia.org/wiki/File:Fjalls%C3%A1rl%C3%B3n_glacier_lake,_Iceland,_20240719_1720_2774.jpg",CC BY 4.0
+lake_3.jpg,lake,uncertain,not_similar_to_supported_leaves,Corn Gray leaf spot,0.3245,0.2025,False,https://commons.wikimedia.org/wiki/File:Nigeen_Lake_pano_(edited).jpg,CC BY-SA 4.0
+river_1.jpg,river,uncertain,not_similar_to_supported_leaves,grape leaf,0.403,0.2909,False,"https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Umland,_Sonnenaufgang_--_2012_--_8084.jpg",CC BY-SA 4.0
+river_2.jpg,river,uncertain,not_similar_to_supported_leaves,Corn rust leaf,0.0986,0.2941,False,"https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Hausd%C3%BClmen,_Kettbach_--_2015_--_8499-503.jpg",CC BY-SA 4.0
+river_3.jpg,river,uncertain,not_similar_to_supported_leaves,Soyabean leaf,0.1049,0.2638,False,https://commons.wikimedia.org/wiki/File:Landscape_with_rainbow_and_the_Old_Bridge_over_the_Nam_Khan_river_in_Luang_Prabang_Laos.jpg,CC BY-SA 4.0
+road_1.jpg,road,uncertain,not_similar_to_supported_leaves,Tomato Early blight leaf,0.0971,0.2755,False,https://commons.wikimedia.org/wiki/File:State_Highway_73_near_Bealey.jpg,CC BY-SA 4.0
+road_2.jpg,road,uncertain,not_similar_to_supported_leaves,Corn leaf blight,0.271,0.1896,False,https://commons.wikimedia.org/wiki/File:Snowy_road_Sosonka_2013_G1.jpg,Public domain
+road_3.jpg,road,uncertain,not_similar_to_supported_leaves,grape leaf,0.1883,0.3754,False,https://commons.wikimedia.org/wiki/File:California_State_Highway_Map_(1966).jpg,Public domain
+street_1.jpg,street,uncertain,not_similar_to_supported_leaves,grape leaf,0.1373,0.1654,False,https://commons.wikimedia.org/wiki/File:Eldridge_Street_Synagogue_(42773).jpg,CC BY-SA 4.0
+street_2.jpg,street,uncertain,not_similar_to_supported_leaves,Tomato Early blight leaf,0.2109,0.298,False,https://commons.wikimedia.org/wiki/File:Mulberry_Street_NYC_c1900_LOC_3g04637u_edit.jpg,Public domain
+street_3.jpg,street,uncertain,not_similar_to_supported_leaves,Tomato Early blight leaf,0.1394,0.2995,False,https://commons.wikimedia.org/wiki/File:NYC_Mulberry_Street_3g04637u.jpg,Public domain
+building_1.jpg,building,uncertain,not_similar_to_supported_leaves,Bell_pepper leaf,0.1724,0.2051,False,https://commons.wikimedia.org/wiki/File:Parked_bicycle_with_graffitied_building_facade_and_doors_in_Amsterdam.jpg,CC BY-SA 4.0
+building_2.jpg,building,uncertain,not_similar_to_supported_leaves,Corn Gray leaf spot,0.1509,0.2522,False,"https://commons.wikimedia.org/wiki/File:Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto,_Japan.jpg",CC BY-SA 4.0
+building_3.jpg,building,uncertain,not_similar_to_supported_leaves,Corn Gray leaf spot,0.3364,0.1296,False,https://commons.wikimedia.org/wiki/File:Facade_of_the_Conjunto_Nacional_cropped_version.jpg,CC0
+house_1.jpg,house,uncertain,not_similar_to_supported_leaves,Corn rust leaf,0.3417,0.1963,False,https://commons.wikimedia.org/wiki/File:Exterior_of_the_House_of_the_Epidii_(Pompeii).jpg,CC BY-SA 4.0
+house_2.jpg,house,uncertain,not_similar_to_supported_leaves,Corn Gray leaf spot,0.2424,0.2725,False,https://commons.wikimedia.org/wiki/File:Old_house_typical_of_the_island_of_Margarita.jpg,CC0
+house_3.jpg,house,uncertain,not_similar_to_supported_leaves,Cherry leaf,0.1033,0.137,False,https://commons.wikimedia.org/wiki/File:U.S._Custom_House_Exterior_018.jpg,CC BY-SA 4.0
+dog_1.jpg,dog,uncertain,not_similar_to_supported_leaves,Corn leaf blight,0.1309,0.2821,False,https://commons.wikimedia.org/wiki/File:Human%E2%80%93canine_friendship_-_girl_hugging_her_dog_tightly_at_golden_hour_in_Laos.jpg,CC BY-SA 4.0
+dog_2.jpg,dog,uncertain,not_similar_to_supported_leaves,Apple leaf,0.3531,0.2712,False,"https://commons.wikimedia.org/wiki/File:DSC09611a_Search_and_Rescue_Dog,_Austrian_Red_Cross_Perchtoldsdorf,_2024-10.jpg",CC BY 4.0
+dog_3.jpg,dog,uncertain,not_similar_to_supported_leaves,Corn Gray leaf spot,0.4789,0.2303,False,https://commons.wikimedia.org/wiki/File:Portrait_of_an_extraordinary_musical_dog_by_Philip_Reinagle_1805.jpg,Public domain
+cat_1.jpg,cat,uncertain,not_similar_to_supported_leaves,Apple rust leaf,0.212,0.1517,False,https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg,CC BY-SA 3.0
+cat_2.jpg,cat,uncertain,not_similar_to_supported_leaves,Apple Scab Leaf,0.0827,0.1581,False,https://commons.wikimedia.org/wiki/File:Felis_catus-cat_on_snow.jpg,CC BY-SA 3.0
+cat_3.jpg,cat,uncertain,not_similar_to_supported_leaves,Blueberry leaf,0.1242,0.27,False,https://commons.wikimedia.org/wiki/File:Cat_playing_with_a_lizard.jpg,CC BY-SA 4.0
+cow_1.jpg,cow,uncertain,not_similar_to_supported_leaves,Corn rust leaf,0.1714,0.2871,False,https://commons.wikimedia.org/wiki/File:A_convenience_by_Glapthorn_Cow_Pasture_-_geograph.org.uk_-_3180568.jpg,CC BY-SA 2.0
+cow_2.jpg,cow,uncertain,not_similar_to_supported_leaves,grape leaf black rot,0.1157,0.218,False,"https://commons.wikimedia.org/wiki/File:Cow_on_pasture,_Ehrenbach.jpg",CC0
+cow_3.jpg,cow,uncertain,not_similar_to_supported_leaves,Corn Gray leaf spot,0.3472,0.3247,False,https://commons.wikimedia.org/wiki/File:Cows_grazing_at_the_Korosica_pasture_04.jpg,CC0
+bird_1.jpg,bird,uncertain,not_similar_to_supported_leaves,Tomato leaf late blight,0.2134,0.2807,False,https://commons.wikimedia.org/wiki/File:Mourning_dove_perched_(61179).jpg,CC BY-SA 4.0
+bird_2.jpg,bird,uncertain,not_similar_to_supported_leaves,Tomato Early blight leaf,0.1262,0.2159,False,https://commons.wikimedia.org/wiki/File:Small_bird_perching_on_a_branch.jpg,CC BY-SA 4.0
+bird_3.jpg,bird,uncertain,not_similar_to_supported_leaves,Corn leaf blight,0.0822,0.1654,False,"https://commons.wikimedia.org/wiki/File:Drake_Harlequin_duck_(Histrionicus_histrionicus)_perched_on_a_rock_in_the_Barnegat_Inlet,_New_Jersey,_USA.jpg",CC BY-SA 4.0
+person_1.jpg,person,uncertain,not_similar_to_supported_leaves,Corn Gray leaf spot,0.273,0.2416,False,"https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man,_Said_to_be_Christopher_Columbus.jpg",Public domain
+person_2.jpg,person,uncertain,not_similar_to_supported_leaves,Peach leaf,0.199,0.2033,False,https://commons.wikimedia.org/wiki/File:Antonello_da_Messina_-_Portrait_of_a_Man_-_National_Gallery_London.jpg,Public domain
+person_3.jpg,person,uncertain,not_similar_to_supported_leaves,Corn leaf blight,0.1539,0.1955,False,https://commons.wikimedia.org/wiki/File:Antonello_da_Messina_-_Portrait_of_a_Man_(Il_Condottiere)_cleaned_version.jpg,Public domain
+car_1.jpg,car,uncertain,not_similar_to_supported_leaves,Corn rust leaf,0.2401,0.237,False,https://commons.wikimedia.org/wiki/File:Abandoned_car_in_Marine_Park_(10852p).jpg,CC BY-SA 4.0
+car_2.jpg,car,uncertain,not_similar_to_supported_leaves,Corn Gray leaf spot,0.2732,0.2989,False,https://commons.wikimedia.org/wiki/File:Car_parked_by_Rhayader_quarry_(1293659).jpg,CC0
+car_3.jpg,car,uncertain,not_similar_to_supported_leaves,Corn rust leaf,0.4659,0.3211,False,https://commons.wikimedia.org/wiki/File:Car_park_near_Fleet_Pond_-_geograph.org.uk_-_1202553.jpg,CC BY-SA 2.0
+food_1.jpg,food,uncertain,not_similar_to_supported_leaves,Cherry leaf,0.1167,0.2321,False,https://commons.wikimedia.org/wiki/File:Piece_of_chocolate_cake_on_a_white_plate_decorated_with_chocolate_sauce.jpg,CC0
+food_2.jpg,food,uncertain,not_similar_to_supported_leaves,Peach leaf,0.3254,0.4496,False,https://commons.wikimedia.org/wiki/File:13-09-01-kochtreffen-wien-RalfR-02.jpg,CC BY 3.0
+food_3.jpg,food,uncertain,not_similar_to_supported_leaves,Blueberry leaf,0.5275,0.2608,False,https://commons.wikimedia.org/wiki/File:A_heap_of_shrimp_shells_on_a_plate_in_Tuntorp_1.jpg,CC BY-SA 4.0
+sky_1.jpg,sky,uncertain,not_similar_to_supported_leaves,Corn leaf blight,0.0989,0.1889,False,https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg,CC BY-SA 4.0
+sky_2.jpg,sky,uncertain,not_similar_to_supported_leaves,Corn leaf blight,0.111,0.2213,False,"https://commons.wikimedia.org/wiki/File:Colorful_clouds_and_blue_sky_with_water_reflection_of_an_island_hosting_trees_at_sunrise_in_Si_Phan_Don,_Laos.jpg",CC BY-SA 4.0
+sky_3.jpg,sky,uncertain,not_similar_to_supported_leaves,Corn rust leaf,0.2295,0.2799,False,"https://commons.wikimedia.org/wiki/File:Colorful_sky_with_orange_clouds_reflecting_in_the_water_of_a_paddy_field,_at_sunset,_Vang_Vieng,_Laos.jpg",CC BY-SA 4.0
+beach_1.jpg,beach,uncertain,not_similar_to_supported_leaves,Corn leaf blight,0.2548,0.2049,False,https://commons.wikimedia.org/wiki/File:Careening_of_a_pirogue_on_a_sandy_beach_of_a_tiny_island_in_the_Mekong_near_Don_Det_in_Laos.jpg,CC BY-SA 4.0
+beach_2.jpg,beach,uncertain,not_similar_to_supported_leaves,Corn leaf blight,0.454,0.2802,False,https://commons.wikimedia.org/wiki/File:Sandy_Hook_Aerial_1_(11022025).jpg,CC BY 4.0
+beach_3.jpg,beach,uncertain,not_similar_to_supported_leaves,Corn leaf blight,0.2184,0.2232,False,"https://commons.wikimedia.org/wiki/File:2020-12-18_Sandy_Beach,_NSW_1.jpg",CC BY-SA 4.0
+mountain_1.jpg,mountain,uncertain,not_similar_to_supported_leaves,Corn leaf blight,0.223,0.1886,False,"https://commons.wikimedia.org/wiki/File:Mountain_Peak,_Alaska_(1999).jpg",CC BY-SA 4.0
+mountain_2.jpg,mountain,uncertain,not_similar_to_supported_leaves,Apple rust leaf,0.1767,0.207,False,https://commons.wikimedia.org/wiki/File:Summitting_Island_Peak.jpg,CC BY 3.0
+mountain_3.jpg,mountain,uncertain,not_similar_to_supported_leaves,Corn leaf blight,0.1905,0.1505,False,"https://commons.wikimedia.org/wiki/File:Cholatse_Peak,_Nepal,_Himalayas.jpg",CC BY 4.0
+lawn_1.jpg,lawn,uncertain,not_similar_to_supported_leaves,Corn leaf blight,0.1554,0.3382,False,https://commons.wikimedia.org/wiki/File:Grass_Lawn_Park.jpg,CC BY-SA 4.0
+lawn_2.jpg,lawn,uncertain,not_similar_to_supported_leaves,Corn Gray leaf spot,0.1531,0.2509,False,https://commons.wikimedia.org/wiki/File:Lawn_of_grass.jpg,CC BY 4.0
+lawn_3.jpg,lawn,uncertain,not_similar_to_supported_leaves,Corn Gray leaf spot,0.1578,0.2894,False,https://commons.wikimedia.org/wiki/File:Lawn_mower_on_the_grass_closeup.jpg,CC BY 2.0
+forest_1.jpg,forest,uncertain,not_similar_to_supported_leaves,Corn rust leaf,0.4665,0.2985,False,https://commons.wikimedia.org/wiki/File:Spring_forest_Yyteri_3.jpg,CC BY-SA 4.0
+forest_2.jpg,forest,uncertain,not_similar_to_supported_leaves,Corn rust leaf,0.2758,0.2255,False,https://commons.wikimedia.org/wiki/File:Beech_forest_M%C3%A1tra_in_winter.jpg,CC BY-SA 4.0
+forest_3.jpg,forest,uncertain,not_similar_to_supported_leaves,Peach leaf,0.0956,0.2475,False,https://commons.wikimedia.org/wiki/File:Forest_road_Slavne_2017_BW_G9.jpg,Public domain
+flower_1.jpg,flower,uncertain,not_similar_to_supported_leaves,Peach leaf,0.6014,0.3665,False,"https://commons.wikimedia.org/wiki/File:Comestible_rose_in_the_Laquenexy_orchard_garden,_Moselle,_France_(01).jpg",CC BY-SA 4.0
+flower_2.jpg,flower,uncertain,not_similar_to_supported_leaves,Peach leaf,0.1071,0.2884,False,https://commons.wikimedia.org/wiki/File:Red_rose_with_black_background.jpg,CC BY-SA 4.0
+flower_3.jpg,flower,uncertain,not_similar_to_supported_leaves,Blueberry leaf,0.214,0.4643,False,https://commons.wikimedia.org/wiki/File:Englische_Rose_-The_Squire-_Raureif-20201107-RM-091853.jpg,CC BY-SA 4.0
+computer_1.jpg,computer,uncertain,not_similar_to_supported_leaves,Corn Gray leaf spot,0.1319,0.1432,False,https://commons.wikimedia.org/wiki/File:IBM_Thinkpad_R51.jpg,CC BY-SA 4.0
+computer_2.jpg,computer,uncertain,not_similar_to_supported_leaves,grape leaf,0.1342,0.1228,False,https://commons.wikimedia.org/wiki/File:Laptop_der_Marke_exone_go_20240203_HOF06886_RAW-Export_000276.png,CC BY 4.0
+computer_3.jpg,computer,uncertain,not_similar_to_supported_leaves,grape leaf,0.2031,0.1442,False,https://commons.wikimedia.org/wiki/File:Schenker_VIA14_Laptop_asv2021-01.jpg,FAL

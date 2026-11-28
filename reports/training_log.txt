@@ -1,0 +1,25 @@
+Device: cuda (NVIDIA GeForce RTX 5060 Laptop GPU)
+27 classes, 1873 train, 375 val images. Caching images...
+Cached in 38s
+ep 01 | train loss 3.326 acc 0.056 | val loss 3.175 acc 0.101 F1 0.090 | 27s *
+ep 02 | train loss 3.135 acc 0.190 | val loss 2.819 acc 0.416 F1 0.370 | 18s *
+ep 03 | train loss 2.414 acc 0.461 | val loss 1.474 acc 0.613 F1 0.568 | 36s *
+ep 04 | train loss 1.689 acc 0.641 | val loss 1.157 acc 0.661 F1 0.637 | 22s *
+ep 05 | train loss 1.450 acc 0.725 | val loss 1.091 acc 0.677 F1 0.640 | 22s *
+ep 06 | train loss 1.285 acc 0.779 | val loss 1.025 acc 0.715 F1 0.677 | 22s *
+ep 07 | train loss 1.214 acc 0.806 | val loss 1.050 acc 0.680 F1 0.648 | 22s
+ep 08 | train loss 1.103 acc 0.866 | val loss 1.009 acc 0.709 F1 0.672 | 22s
+ep 09 | train loss 1.044 acc 0.894 | val loss 1.040 acc 0.701 F1 0.667 | 22s
+ep 10 | train loss 1.030 acc 0.899 | val loss 1.070 acc 0.709 F1 0.679 | 22s *
+ep 11 | train loss 0.969 acc 0.928 | val loss 1.058 acc 0.699 F1 0.661 | 22s
+ep 12 | train loss 0.926 acc 0.941 | val loss 1.074 acc 0.736 F1 0.699 | 22s *
+ep 13 | train loss 0.935 acc 0.938 | val loss 1.094 acc 0.701 F1 0.663 | 22s
+ep 14 | train loss 0.898 acc 0.953 | val loss 1.097 acc 0.715 F1 0.688 | 22s
+ep 15 | train loss 0.875 acc 0.959 | val loss 1.096 acc 0.720 F1 0.688 | 22s
+ep 16 | train loss 0.861 acc 0.966 | val loss 1.102 acc 0.723 F1 0.683 | 22s
+ep 17 | train loss 0.860 acc 0.969 | val loss 1.083 acc 0.707 F1 0.676 | 22s
+ep 18 | train loss 0.843 acc 0.971 | val loss 1.090 acc 0.720 F1 0.682 | 22s
+ep 19 | train loss 0.847 acc 0.973 | val loss 1.091 acc 0.704 F1 0.675 | 22s
+ep 20 | train loss 0.825 acc 0.982 | val loss 1.055 acc 0.723 F1 0.695 | 22s
+Early stopping at epoch 20 (best epoch 12, val macro-F1 0.699)
+Calibration: confidence threshold 0.39 (val coverage 83.20%, selective acc 80.13%); gate threshold 0.478

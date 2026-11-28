@@ -1,0 +1,49 @@
+{# Result panel (included in index.html). Filled by static/js/script.js from the /predict response. #}
+<div class="result-wrap" id="resultPanel" hidden aria-live="polite">
+  <div class="result-head">
+    <h2 data-i18n="result_title">Analysis result</h2>
+    <button type="button" class="btn btn-outline" id="newBtn"><svg class="ic"><use href="#i-refresh"/></svg><span data-i18n="btn_new">Analyse another image</span></button>
+  </div>
+
+  <div class="result-grid">
+    <figure class="card result-image">
+      <img id="resultImg" alt="">
+    </figure>
+
+    <!-- Confident result -->
+    <div class="card result-summary" id="resultOk" hidden>
+      <span class="status-badge" id="statusBadge"></span>
+      <dl class="result-facts">
+        <div><dt data-i18n="result_crop">Crop</dt><dd id="resCrop"></dd></div>
+        <div><dt data-i18n="result_condition">Condition</dt><dd id="resCondition"></dd></div>
+      </dl>
+      <div class="confidence">
+        <div class="confidence-label"><span data-i18n="result_confidence">Model confidence</span><b id="resConfidence"></b></div>
+        <div class="meter big"><span id="resMeter"></span></div>
+      </div>
+      <p class="pathogen" id="resPathogenRow" hidden><span data-i18n="result_pathogen">Cause (pathogen)</span>: <i id="resPathogen"></i></p>
+      <div class="alert alert-warn" id="resLowReliability" hidden><svg class="ic"><use href="#i-alert"/></svg><span data-i18n="result_low_reliability"></span></div>
+      <p class="muted small" data-i18n="result_disclaimer"></p>
+    </div>
+
+    <!-- Uncertain / unsupported result: no disease-specific advice is shown -->
+    <div class="card result-uncertain" id="resultUncertain" hidden>
+      <div class="uncertain-icon"><svg class="ic"><use href="#i-alert"/></svg></div>
+      <h3 data-i18n="uncertain_title">Unable to identify reliably</h3>
+      <p class="uncertain-msg" data-i18n="uncertain_message"></p>
+      <p class="muted" id="uncertainReason"></p>
+      <p class="muted" data-i18n="uncertain_tips"></p>
+    </div>
+  </div>
+
+  <div class="info-grid" id="infoPanel" hidden>
+    <article class="card info-card info-wide"><h3><svg class="ic"><use href="#i-book"/></svg><span data-i18n="result_description">About this condition</span></h3><p id="infoDescription"></p></article>
+    <article class="card info-card" id="cardSymptoms"><h3><svg class="ic"><use href="#i-virus"/></svg><span data-i18n="result_symptoms">Common symptoms</span></h3><ul id="infoSymptoms"></ul></article>
+    <article class="card info-card" id="cardCauses"><h3><svg class="ic"><use href="#i-alert"/></svg><span data-i18n="result_causes">Possible causes</span></h3><ul id="infoCauses"></ul></article>
+    <article class="card info-card" id="cardPrevention"><h3><svg class="ic"><use href="#i-shield"/></svg><span data-i18n="result_prevention">Prevention</span></h3><ul id="infoPrevention"></ul></article>
+    <article class="card info-card" id="cardManagement"><h3><svg class="ic"><use href="#i-clipboard"/></svg><span data-i18n="result_management">Management and treatment</span></h3><ul id="infoManagement"></ul>
+      <p class="note" data-i18n="result_treatment_note"></p></article>
+    <article class="card info-card info-wide" id="cardMissing" hidden><p id="infoMissing"></p></article>
+    <article class="card info-card info-wide small-print" id="cardRefs" hidden><h4 data-i18n="result_references">Information sources</h4><p id="infoRefs" class="muted small"></p></article>
+  </div>
+</div>

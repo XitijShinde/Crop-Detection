@@ -1,0 +1,313 @@
+{
+  "official_test": {
+    "n": 236,
+    "accuracy": 0.673728813559322,
+    "macro_f1": 0.6691678092507675,
+    "weighted_f1": 0.6727258155625914,
+    "macro_precision": 0.7084665334665335,
+    "macro_recall": 0.6769173213617657,
+    "policy_coverage": 0.7923728813559322,
+    "policy_selective_accuracy": 0.732620320855615,
+    "top3_accuracy": 0.9067796610169492
+  },
+  "clean_test": {
+    "n": 221,
+    "accuracy": 0.6923076923076923,
+    "macro_f1": 0.6827472249708931,
+    "weighted_f1": 0.6915168953904883,
+    "macro_precision": 0.7236478542034097,
+    "macro_recall": 0.6961787184009405,
+    "policy_coverage": 0.7873303167420814,
+    "policy_selective_accuracy": 0.7586206896551724,
+    "top3_accuracy": 0.9049773755656109
+  },
+  "thresholds": {
+    "confidence": 0.39,
+    "domain_similarity": 0.4775642156600952
+  },
+  "upload_validation_rejections_on_test": 0,
+  "negatives": {
+    "n": 60,
+    "rejected_fraction": 1.0,
+    "rejected_by_gate": 60,
+    "rejected_by_confidence": 0,
+    "rejected_by_validation": 0
+  },
+  "external_leaves": {
+    "n": 20,
+    "answered": 12,
+    "answered_correct": 9
+  },
+  "per_class": [
+    {
+      "class": "Apple leaf",
+      "train_images": 68,
+      "test_images": 9,
+      "precision": 0.4444444444444444,
+      "recall": 0.8888888888888888,
+      "f1": 0.5925925925925926,
+      "policy_coverage": 0.7777777777777778,
+      "reliability": "very small test set - metric unstable"
+    },
+    {
+      "class": "Apple rust leaf",
+      "train_images": 65,
+      "test_images": 10,
+      "precision": 0.8571428571428571,
+      "recall": 0.6,
+      "f1": 0.7058823529411765,
+      "policy_coverage": 0.6,
+      "reliability": "ok"
+    },
+    {
+      "class": "Apple Scab Leaf",
+      "train_images": 68,
+      "test_images": 10,
+      "precision": 0.7142857142857143,
+      "recall": 0.5,
+      "f1": 0.5882352941176471,
+      "policy_coverage": 0.6,
+      "reliability": "ok"
+    },
+    {
+      "class": "Bell_pepper leaf",
+      "train_images": 44,
+      "test_images": 8,
+      "precision": 0.7,
+      "recall": 0.875,
+      "f1": 0.7777777777777778,
+      "policy_coverage": 0.625,
+      "reliability": "few training images; very small test set - metric unstable"
+    },
+    {
+      "class": "Bell_pepper leaf spot",
+      "train_images": 48,
+      "test_images": 9,
+      "precision": 0.6,
+      "recall": 0.3333333333333333,
+      "f1": 0.42857142857142855,
+      "policy_coverage": 0.8888888888888888,
+      "reliability": "few training images; very small test set - metric unstable; poor test performance"
+    },
+    {
+      "class": "Blueberry leaf",
+      "train_images": 87,
+      "test_images": 11,
+      "precision": 0.7,
+      "recall": 0.6363636363636364,
+      "f1": 0.6666666666666666,
+      "policy_coverage": 0.5454545454545454,
+      "reliability": "ok"
+    },
+    {
+      "class": "Cherry leaf",
+      "train_images": 40,
+      "test_images": 10,
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.3333333333333333,
+      "policy_coverage": 0.8,
+      "reliability": "few training images; poor test performance"
+    },
+    {
+      "class": "Corn Gray leaf spot",
+      "train_images": 51,
+      "test_images": 4,
+      "precision": 0.125,
+      "recall": 0.25,
+      "f1": 0.16666666666666666,
+      "policy_coverage": 1.0,
+      "reliability": "very small test set - metric unstable; poor test performance"
+    },
+    {
+      "class": "Corn leaf blight",
+      "train_images": 144,
+      "test_images": 12,
+      "precision": 0.6363636363636364,
+      "recall": 0.5833333333333334,
+      "f1": 0.6086956521739131,
+      "policy_coverage": 1.0,
+      "reliability": "ok"
+    },
+    {
+      "class": "Corn rust leaf",
+      "train_images": 88,
+      "test_images": 10,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8888888888888888,
+      "policy_coverage": 0.8,
+      "reliability": "ok"
+    },
+    {
+      "class": "grape leaf",
+      "train_images": 47,
+      "test_images": 12,
+      "precision": 0.9230769230769231,
+      "recall": 1.0,
+      "f1": 0.96,
+      "policy_coverage": 1.0,
+      "reliability": "few training images"
+    },
+    {
+      "class": "grape leaf black rot",
+      "train_images": 46,
+      "test_images": 8,
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333333333333333,
+      "policy_coverage": 0.75,
+      "reliability": "few training images; very small test set - metric unstable"
+    },
+    {
+      "class": "Peach leaf",
+      "train_images": 83,
+      "test_images": 9,
+      "precision": 0.8888888888888888,
+      "recall": 0.8888888888888888,
+      "f1": 0.8888888888888888,
+      "policy_coverage": 0.8888888888888888,
+      "reliability": "very small test set - metric unstable"
+    },
+    {
+      "class": "Potato leaf early blight",
+      "train_images": 81,
+      "test_images": 8,
+      "precision": 0.5714285714285714,
+      "recall": 0.5,
+      "f1": 0.5333333333333333,
+      "policy_coverage": 1.0,
+      "reliability": "very small test set - metric unstable"
+    },
+    {
+      "class": "Potato leaf late blight",
+      "train_images": 74,
+      "test_images": 8,
+      "precision": 0.36363636363636365,
+      "recall": 0.5,
+      "f1": 0.42105263157894735,
+      "policy_coverage": 0.875,
+      "reliability": "very small test set - metric unstable; poor test performance"
+    },
+    {
+      "class": "Raspberry leaf",
+      "train_images": 92,
+      "test_images": 7,
+      "precision": 0.875,
+      "recall": 1.0,
+      "f1": 0.9333333333333333,
+      "policy_coverage": 1.0,
+      "reliability": "very small test set - metric unstable"
+    },
+    {
+      "class": "Soyabean leaf",
+      "train_images": 46,
+      "test_images": 8,
+      "precision": 1.0,
+      "recall": 0.625,
+      "f1": 0.7692307692307693,
+      "policy_coverage": 0.75,
+      "reliability": "few training images; very small test set - metric unstable"
+    },
+    {
+      "class": "Squash Powdery mildew leaf",
+      "train_images": 102,
+      "test_images": 6,
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1": 0.9230769230769231,
+      "policy_coverage": 1.0,
+      "reliability": "very small test set - metric unstable"
+    },
+    {
+      "class": "Strawberry leaf",
+      "train_images": 73,
+      "test_images": 8,
+      "precision": 0.8888888888888888,
+      "recall": 1.0,
+      "f1": 0.9411764705882353,
+      "policy_coverage": 1.0,
+      "reliability": "very small test set - metric unstable"
+    },
+    {
+      "class": "Tomato Early blight leaf",
+      "train_images": 57,
+      "test_images": 9,
+      "precision": 0.7272727272727273,
+      "recall": 0.8888888888888888,
+      "f1": 0.8,
+      "policy_coverage": 0.8888888888888888,
+      "reliability": "very small test set - metric unstable"
+    },
+    {
+      "class": "Tomato leaf",
+      "train_images": 47,
+      "test_images": 8,
+      "precision": 0.8333333333333334,
+      "recall": 0.625,
+      "f1": 0.7142857142857143,
+      "policy_coverage": 0.625,
+      "reliability": "few training images; very small test set - metric unstable"
+    },
+    {
+      "class": "Tomato leaf bacterial spot",
+      "train_images": 80,
+      "test_images": 9,
+      "precision": 0.18181818181818182,
+      "recall": 0.2222222222222222,
+      "f1": 0.2,
+      "policy_coverage": 0.6666666666666666,
+      "reliability": "very small test set - metric unstable; poor test performance"
+    },
+    {
+      "class": "Tomato leaf late blight",
+      "train_images": 76,
+      "test_images": 10,
+      "precision": 0.625,
+      "recall": 0.5,
+      "f1": 0.5555555555555556,
+      "policy_coverage": 0.7,
+      "reliability": "ok"
+    },
+    {
+      "class": "Tomato leaf mosaic virus",
+      "train_images": 36,
+      "test_images": 10,
+      "precision": 0.7142857142857143,
+      "recall": 0.5,
+      "f1": 0.5882352941176471,
+      "policy_coverage": 0.6,
+      "reliability": "few training images"
+    },
+    {
+      "class": "Tomato leaf yellow virus",
+      "train_images": 54,
+      "test_images": 6,
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1": 0.9230769230769231,
+      "policy_coverage": 0.8333333333333334,
+      "reliability": "very small test set - metric unstable"
+    },
+    {
+      "class": "Tomato mold leaf",
+      "train_images": 69,
+      "test_images": 6,
+      "precision": 0.4444444444444444,
+      "recall": 0.6666666666666666,
+      "f1": 0.5333333333333333,
+      "policy_coverage": 0.5,
+      "reliability": "very small test set - metric unstable"
+    },
+    {
+      "class": "Tomato Septoria leaf spot",
+      "train_images": 107,
+      "test_images": 11,
+      "precision": 0.6,
+      "recall": 0.8181818181818182,
+      "f1": 0.6923076923076923,
+      "policy_coverage": 0.8181818181818182,
+      "reliability": "ok"
+    }
+  ]
+}
